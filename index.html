@@ -1,0 +1,1436 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<meta name="color-scheme" content="light" />
+<meta name="theme-color" content="#F5EFE4" />
+<title>🇹🇼 타이베이 2박 3일 · 손현수 &amp; 이다빈</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23C2492F'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-size='34' font-family='sans-serif' font-weight='700' fill='%23FFFCF6'%3E%E5%8F%B0%3C/text%3E%3C/svg%3E" />
+<style>
+  :root{
+    --bg:#F5EFE4;
+    --paper:#FFFCF6;
+    --paper-2:#F1E8D8;
+    --ink:#1F2529;
+    --ink-2:#3B4449;
+    --muted:#6E6A61;
+    --line:rgba(31,37,41,.13);
+    --line-2:rgba(31,37,41,.08);
+    --terra:#C2492F;
+    --terra-deep:#98341F;
+    --terra-soft:rgba(194,73,47,.10);
+    --jade:#12776A;
+    --jade-deep:#0C5B51;
+    --jade-soft:rgba(18,119,106,.11);
+    --gold:#A9771F;
+    --gold-soft:rgba(169,119,31,.13);
+    --shadow:0 1px 2px rgba(31,37,41,.04), 0 10px 30px -14px rgba(31,37,41,.20);
+    --radius:20px;
+    --sans:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR","Noto Sans CJK KR","Malgun Gothic","Segoe UI",Roboto,sans-serif;
+    --serif:"Noto Serif CJK KR","Noto Serif KR","AppleMyungjo","Nanum Myeongjo","Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+    --zh:"PingFang TC","Noto Sans TC","Noto Sans CJK TC","Microsoft JhengHei","Heiti TC","Noto Sans CJK KR",sans-serif;
+  }
+  *,*::before,*::after{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;padding:0;color:var(--ink);
+    font-family:var(--sans);font-size:15px;line-height:1.5;
+    background:
+      radial-gradient(1100px 460px at 88% -8%, rgba(194,73,47,.07), transparent 62%),
+      radial-gradient(900px 420px at -12% 8%, rgba(18,119,106,.06), transparent 58%),
+      var(--bg);
+    background-attachment:fixed;
+  }
+  body.modal-open{overflow:hidden}
+  button{font-family:inherit}
+  input,select{font-family:inherit}
+  :focus-visible{outline:2px solid var(--terra);outline-offset:2px}
+  .ic{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:0 0 auto}
+  .skip{position:absolute;left:8px;top:-60px;z-index:999}
+  .skip:focus{top:8px;background:var(--ink);color:var(--paper);padding:8px 12px;border-radius:8px}
+
+  /* ---------- Top bar ---------- */
+  .topbar{position:sticky;top:0;z-index:50;background:rgba(245,239,228,.9);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid var(--line-2)}
+  .topbar-in{max-width:880px;margin:0 auto;display:flex;align-items:center;gap:10px;min-height:54px;padding:0 14px}
+  .brand{display:flex;align-items:center;gap:6px;font-weight:750;font-size:15px;letter-spacing:-.01em;white-space:nowrap}
+  .brand .flag{font-size:16px;line-height:1}
+  .brand-d{color:var(--muted);font-weight:650;font-size:13px}
+  .dday{margin-left:auto;background:var(--ink);color:var(--paper);font-size:12.5px;font-weight:800;border-radius:999px;padding:6px 11px;letter-spacing:.02em;font-variant-numeric:tabular-nums;white-space:nowrap}
+  .tabs{display:none;gap:2px;background:var(--paper-2);border:1px solid var(--line-2);border-radius:999px;padding:3px;margin-left:14px}
+  .tabs .tab-btn{min-height:36px;padding:0 14px;border-radius:999px;border:0;background:transparent;font-size:13px;font-weight:700;color:var(--ink-2);cursor:pointer}
+  .tabs .tab-btn.active{background:var(--ink);color:var(--paper)}
+
+  /* ---------- Layout ---------- */
+  .wrap{max-width:880px;margin:0 auto;padding:14px 14px calc(92px + env(safe-area-inset-bottom))}
+  .panel{display:none}
+  .panel.active{display:block;animation:panelIn .2s ease}
+  @keyframes panelIn{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+  @media (prefers-reduced-motion:reduce){*{animation:none !important;transition:none !important}}
+
+  .card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:17px;margin-bottom:13px}
+  .card-top{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+  .card-top > :last-child{margin-left:auto}
+  .card-meta{font-size:11.5px;color:var(--muted);font-weight:650}
+  .pill{display:inline-flex;align-items:center;gap:4px;font-size:11.5px;font-weight:750;padding:4px 10px;border-radius:999px;letter-spacing:.01em;white-space:nowrap}
+  .pill-terra{background:var(--terra-soft);color:var(--terra-deep)}
+  .pill-jade{background:var(--jade-soft);color:var(--jade-deep)}
+  .pill-gold{background:var(--gold-soft);color:#775110}
+  .pill-ink{background:rgba(31,37,41,.08);color:var(--ink-2)}
+  .eyebrow{font-size:10.5px;letter-spacing:.15em;text-transform:uppercase;color:var(--terra-deep);font-weight:800}
+  .sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin:22px 4px 10px}
+  .sec-head h2{font-family:var(--serif);font-size:21px;font-weight:700;margin:0;letter-spacing:-.01em}
+  .sec-sub{font-size:11.5px;color:var(--muted);font-weight:650;white-space:nowrap}
+  .muted{color:var(--muted)}
+  .hl{color:var(--terra-deep)}
+
+  /* ---------- Hero ---------- */
+  .hero{position:relative;overflow:hidden;background:linear-gradient(158deg,#FFFDF8 0%,#FBF4E7 68%,#F5EAD7 100%)}
+  .hero::after{content:"";position:absolute;right:-70px;top:-70px;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle at 35% 35%, rgba(194,73,47,.16), rgba(194,73,47,.02) 70%);pointer-events:none}
+  .hero-grid{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap;position:relative;z-index:1}
+  .hero-title{font-family:var(--serif);font-size:clamp(31px,9vw,46px);line-height:1.08;letter-spacing:-.015em;margin:8px 0 8px;font-weight:700}
+  .hero-sub{margin:0;font-size:12.5px;color:var(--muted);font-weight:650}
+  .count-box{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:11px 13px 10px;min-width:122px;box-shadow:0 8px 20px -12px rgba(31,37,41,.3);text-align:center}
+  .count-label{font-size:10.5px;font-weight:800;letter-spacing:.1em;color:var(--muted)}
+  .count-num{font-family:var(--serif);font-size:34px;font-weight:800;line-height:1.05;color:var(--terra-deep);font-variant-numeric:tabular-nums}
+  .count-sub{font-size:10.5px;color:var(--muted);line-height:1.35;margin-top:3px}
+  .hero-next{position:relative;z-index:1;margin-top:14px;display:flex;align-items:center;gap:8px;background:var(--terra-soft);border:1px solid rgba(194,73,47,.18);border-radius:12px;padding:10px 12px;font-size:12.5px;font-weight:700;color:var(--terra-deep);line-height:1.45}
+  .hero-next .ic{width:16px;height:16px}
+  .hero-facts{position:relative;z-index:1;display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+  .hfact{font-size:11.5px;font-weight:650;color:var(--ink-2);background:var(--paper);border:1px solid var(--line-2);border-radius:999px;padding:5px 10px}
+
+  /* ---------- Ticket / flight ---------- */
+  .ticket{position:relative;overflow:hidden}
+  .ribbon{height:4px;margin:-17px -17px 14px;background:linear-gradient(90deg,var(--terra) 0%,#DE8A55 100%)}
+  .ticket-return .ribbon{background:linear-gradient(90deg,var(--jade) 0%,#3FA595 100%)}
+  .flight-name{font-size:13.5px;font-weight:650;color:var(--ink-2)}
+  .flight-name b{font-weight:800;color:var(--ink);letter-spacing:.01em}
+  .trip-row{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:8px;margin:4px 0 2px}
+  .port-code{font-family:var(--serif);font-size:29px;font-weight:700;line-height:1;letter-spacing:.01em}
+  .port-time{font-size:22px;font-weight:750;font-variant-numeric:tabular-nums;margin-top:3px;line-height:1.15}
+  .port-name{font-size:11.5px;color:var(--muted);margin-top:3px;font-weight:600}
+  .port.right{text-align:right}
+  .trip-mid{text-align:center;color:var(--muted);min-width:82px}
+  .trip-dur{font-size:10.5px;font-weight:700;white-space:nowrap}
+  .trip-line{display:flex;align-items:center;gap:4px;margin:4px 0;color:var(--terra)}
+  .trip-line span{flex:1;height:1px;background:var(--line);min-width:12px}
+  .trip-line .ic{width:15px;height:15px}
+  .ticket-return .trip-line{color:var(--jade)}
+  .trip-dir{font-size:10.5px;font-weight:700}
+  .perf{position:relative;height:1px;background-image:linear-gradient(90deg,var(--line) 55%,transparent 0);background-size:10px 1px;margin:14px -17px}
+  .perf::before,.perf::after{content:"";position:absolute;top:-8px;width:16px;height:16px;border-radius:50%;background:var(--bg);border:1px solid var(--line)}
+  .perf::before{left:-9px}
+  .perf::after{right:-9px}
+  .pnr-grid{display:flex;flex-wrap:wrap;gap:8px}
+  .copy-chip{display:inline-flex;align-items:center;gap:8px;border:1px dashed rgba(31,37,41,.28);background:var(--paper-2);border-radius:12px;padding:8px 11px;min-height:44px;cursor:pointer;color:var(--ink);transition:transform .1s,border-color .15s}
+  .copy-chip:hover{border-color:var(--terra)}
+  .copy-chip:active{transform:scale(.98)}
+  .copy-chip .cc-k{font-size:11px;color:var(--muted);font-weight:650}
+  .copy-chip .cc-v{font-size:14px;font-weight:800;letter-spacing:.04em;font-variant-numeric:tabular-nums}
+  .copy-chip .ic{width:14px;height:14px;color:var(--terra)}
+  .copy-chip.small{min-height:38px;padding:5px 10px;border-radius:10px;gap:6px}
+  .copy-chip.small .cc-v{font-size:13.5px}
+  .ticket-notes{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:5px}
+  .ticket-notes li{position:relative;padding-left:12px;font-size:12.5px;color:var(--ink-2);line-height:1.5}
+  .ticket-notes li::before{content:"";position:absolute;left:0;top:7px;width:4px;height:4px;border-radius:50%;background:var(--terra)}
+
+  /* ---------- Hotel / KV ---------- */
+  .hotel-name{font-family:var(--zh);font-size:24px;font-weight:800;margin:0 0 10px;letter-spacing:.01em;line-height:1.25}
+  .hotel-name span{font-family:var(--sans);font-size:13px;color:var(--muted);font-weight:650;margin-left:4px;letter-spacing:0}
+  .addr-box{display:flex;flex-wrap:wrap;align-items:center;gap:8px;justify-content:space-between;background:var(--paper-2);border-radius:14px;padding:10px 11px;margin-bottom:10px}
+  .addr-zh{font-family:var(--zh);font-size:19px;font-weight:800;letter-spacing:.01em}
+  .kv{display:grid}
+  .kv-row{display:flex;gap:10px;padding:8px 0;border-top:1px solid var(--line-2);font-size:13px;align-items:flex-start}
+  .kv-k{flex:0 0 72px;color:var(--muted);font-weight:700;font-size:11.5px;padding-top:2px}
+  .kv-v{flex:1;min-width:0;color:var(--ink-2);line-height:1.5}
+  .note-warn{display:flex;gap:8px;align-items:flex-start;background:rgba(169,119,31,.10);border:1px solid rgba(169,119,31,.22);color:#6A4B11;border-radius:12px;padding:10px 12px;font-size:12.5px;line-height:1.5;margin-top:10px}
+  .note-warn .ic{width:16px;height:16px;margin-top:1px}
+  .note-line{margin:0 0 8px;font-size:12.5px;color:var(--ink-2);line-height:1.5}
+  .link-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+  .btn-link{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 14px;border-radius:12px;border:1px solid var(--line);background:var(--paper);color:var(--ink);font-size:12.5px;font-weight:750;text-decoration:none;cursor:pointer;font-family:inherit}
+  .btn-link .ic{width:14px;height:14px;color:var(--terra)}
+  .btn-link:active{background:var(--paper-2)}
+
+  /* ---------- Weather ---------- */
+  .wx-main{display:flex;align-items:center;gap:14px;margin-bottom:12px}
+  .wx-ico{width:56px;height:56px;border-radius:16px;background:linear-gradient(140deg,#FCEBC4,#F6D18F);display:grid;place-items:center;font-size:29px;flex:0 0 auto}
+  .wx-cond{font-size:15px;font-weight:750}
+  .wx-temps{font-family:var(--serif);font-size:30px;font-weight:800;line-height:1.15}
+  .wx-temps span{font-size:19px;color:var(--muted);font-weight:600;margin-left:2px}
+  .wx-bar{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+  .wx-bar .t{font-size:12px;font-weight:750;color:var(--muted);width:26px;font-variant-numeric:tabular-nums}
+  .wx-bar .t.hi{text-align:right}
+  .wx-track{flex:1;height:8px;border-radius:99px;background:linear-gradient(90deg,var(--jade) 0%,#E6B25C 55%,var(--terra) 100%);opacity:.9}
+  .wx-chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+  .wx-chips span{font-size:12px;font-weight:700;background:var(--paper-2);border-radius:999px;padding:5px 10px;color:var(--ink-2)}
+  .wx-note{margin:0;font-size:12.5px;color:var(--muted);line-height:1.55}
+
+  /* ---------- Reminders ---------- */
+  .rem-list{list-style:none;margin:0;padding:0;display:grid}
+  .rem-list li{display:flex;gap:10px;padding:10px 0;border-top:1px solid var(--line-2);align-items:flex-start}
+  .rem-list li:first-child{border-top:0;padding-top:2px}
+  .rem-ico{font-size:16px;line-height:1.4;flex:0 0 auto;width:22px;text-align:center}
+  .rem-list b{display:block;font-size:13.5px;font-weight:750;line-height:1.45}
+  .rem-list div > span{display:block;font-size:12.5px;color:var(--muted);line-height:1.5;margin-top:1px}
+
+  /* ---------- Emergency ---------- */
+  .em-list{display:grid;gap:8px}
+  .em-row{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px;padding:10px 12px;border-radius:14px;border:1px solid var(--line);background:var(--paper);text-decoration:none;color:var(--ink);min-height:56px}
+  .em-row:active{background:var(--paper-2)}
+  .em-txt{flex:1;min-width:140px}
+  .em-txt b{display:block;font-size:13.5px;font-weight:750;line-height:1.4}
+  .em-txt span{display:block;font-size:11.5px;color:var(--muted);line-height:1.4;margin-top:1px}
+  .em-num{margin-left:auto;display:inline-flex;align-items:center;gap:6px;background:var(--terra-soft);color:var(--terra-deep);border-radius:10px;padding:8px 10px;font-size:12.5px;font-weight:800;font-variant-numeric:tabular-nums;white-space:nowrap}
+  .em-num .ic{width:13px;height:13px}
+  .em-num.big{font-size:17px;font-family:var(--serif)}
+
+  /* ---------- Schedule ---------- */
+  .day-pills{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 10px;margin:0 -2px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .day-pills::-webkit-scrollbar{display:none}
+  @media (max-width:879px){
+    .day-pills{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 24px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 24px),transparent)}
+  }
+  .day-pill{flex:0 0 auto;min-height:42px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--paper);color:var(--ink-2);font-size:12.5px;font-weight:750;cursor:pointer;white-space:nowrap;display:inline-flex;align-items:center}
+  .day-pill.active{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+  .day-head{padding:4px 4px 14px}
+  .day-title{font-family:var(--serif);font-size:26px;font-weight:700;margin:5px 0 6px;letter-spacing:-.01em;line-height:1.2}
+  .day-sum{margin:0;font-size:13px;color:var(--muted);line-height:1.6}
+
+  .timeline{list-style:none;margin:0;padding:0}
+  .tl-item{position:relative;padding:0 0 17px 24px}
+  .tl-item::before{content:"";position:absolute;left:5px;top:16px;bottom:-4px;width:2px;background:var(--line);border-radius:2px}
+  .tl-item:last-child::before{display:none}
+  .tl-item::after{content:"";position:absolute;left:0;top:4px;width:12px;height:12px;border-radius:50%;background:var(--paper);border:2.5px solid var(--terra)}
+  .tl-item.is-transit::after{border-color:var(--jade);background:var(--jade)}
+  .tl-item.is-flight::after{border-color:var(--ink);background:var(--ink)}
+  .tl-time{display:inline-block;font-size:11.5px;font-weight:800;color:var(--terra-deep);letter-spacing:.02em;background:var(--terra-soft);padding:2px 7px;border-radius:6px;font-variant-numeric:tabular-nums;margin-bottom:4px}
+  .tl-item.is-transit .tl-time{color:var(--jade-deep);background:var(--jade-soft)}
+  .tl-item.is-flight .tl-time{color:var(--ink);background:rgba(31,37,41,.08)}
+  .tl-title{font-size:15px;font-weight:750;line-height:1.42;display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+  .tl-tag{font-size:10px;font-weight:800;letter-spacing:.06em;color:var(--muted);border:1px solid var(--line);border-radius:5px;padding:1px 5px}
+  .tl-desc{font-size:13px;color:var(--ink-2);line-height:1.6;margin-top:3px}
+  .tl-steps{display:flex;flex-wrap:wrap;align-items:center;gap:5px;margin-top:7px}
+  .step{display:inline-flex;align-items:center;font-size:11.5px;font-weight:700;color:var(--jade-deep);background:var(--jade-soft);border-radius:8px;padding:4px 8px;line-height:1.4}
+  .step-arr{color:var(--muted);font-size:11px;font-weight:700}
+  .tl-tip{font-size:12.5px;color:var(--ink-2);background:var(--paper-2);border-radius:10px;padding:8px 10px;margin-top:7px;line-height:1.5}
+  .tl-warn{display:flex;gap:7px;align-items:flex-start;font-size:12.5px;color:#6A4B11;background:rgba(169,119,31,.10);border-radius:10px;padding:8px 10px;margin-top:7px;line-height:1.5}
+  .tl-warn .ic{width:15px;height:15px;margin-top:1px}
+  .tl-links{display:flex;flex-wrap:wrap;gap:6px;margin-top:7px}
+  .maplink{display:inline-flex;align-items:center;gap:4px;min-height:34px;padding:0 10px;border-radius:9px;border:1px solid var(--line);background:var(--paper);color:var(--ink-2);font-family:inherit;font-size:12px;font-weight:750;text-decoration:none;cursor:pointer}
+  .maplink .ic{width:12px;height:12px}
+  .maplink:active{background:var(--paper-2)}
+
+  .bus-card{background:linear-gradient(155deg,#0F6E63 0%,#0B554C 100%);color:#F4F1E8;border-radius:20px;padding:16px 16px 15px;margin-bottom:16px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+  .bus-card::after{content:"965";position:absolute;right:-4px;bottom:-26px;font-family:var(--serif);font-size:104px;font-weight:800;color:rgba(255,255,255,.07);letter-spacing:-.04em;pointer-events:none;line-height:1}
+  .bus-head{display:flex;align-items:center;gap:10px;margin-bottom:8px;position:relative;z-index:1}
+  .bus-badge{display:inline-flex;align-items:center;gap:5px;background:#F4F1E8;color:#0B554C;border-radius:10px;padding:5px 9px;font-weight:800;font-size:13.5px;flex:0 0 auto}
+  .bus-badge .ic{width:15px;height:15px}
+  .bus-title{font-size:15px;font-weight:750;line-height:1.3}
+  .bus-sub{font-size:11.5px;opacity:.82;font-weight:650;margin-top:1px}
+  .bus-rows{margin:0;display:grid;position:relative;z-index:1}
+  .bus-row{display:flex;gap:10px;padding:7px 0;border-top:1px solid rgba(255,255,255,.15);font-size:12.5px;line-height:1.5}
+  .bus-row dt{flex:0 0 56px;opacity:.72;font-weight:650}
+  .bus-row dd{margin:0;flex:1;font-weight:650}
+  .bus-tip{position:relative;z-index:1;margin-top:8px;background:rgba(255,255,255,.12);border-radius:10px;padding:8px 10px;font-size:12.5px;font-weight:650;line-height:1.5}
+  .bus-card .link-row{margin-top:12px;position:relative;z-index:1}
+  .bus-card .btn-link{background:#F4F1E8;border-color:transparent;color:#0B554C}
+  .bus-card .btn-link .ic{color:#0B554C}
+
+  .spots{margin-top:4px;background:var(--paper);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);overflow:hidden}
+  .spots summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:14px 16px;min-height:54px}
+  .spots summary::-webkit-details-marker{display:none}
+  .spots-sum-main{font-size:14px;font-weight:750}
+  .spots-sum-sub{font-size:11.5px;color:var(--muted);font-weight:650;display:inline-flex;align-items:center;gap:6px;text-align:right}
+  .spots-sum-sub::after{content:"▾";font-size:11px;transition:transform .2s}
+  .spots[open] .spots-sum-sub::after{transform:rotate(180deg)}
+  .spot-grid{display:grid;gap:8px;padding:0 12px 12px}
+  .spot{border:1px solid var(--line-2);border-radius:14px;padding:11px 12px;background:#FFFEFB}
+  .spot-name{font-size:13.5px;font-weight:750;line-height:1.4}
+  .spot-zh{font-family:var(--zh);font-size:12px;color:var(--muted);margin-top:1px;font-weight:650}
+  .spot-desc{font-size:12px;color:var(--ink-2);line-height:1.5;margin:5px 0 8px}
+
+  /* ---------- Calculator ---------- */
+  .conv{display:grid;grid-template-columns:1fr;gap:8px}
+  .conv-field{display:block}
+  .conv-field > span{display:block;font-size:11.5px;font-weight:700;color:var(--muted);margin-bottom:4px}
+  .conv-inwrap{display:flex;align-items:center;gap:6px;background:var(--paper-2);border:1.5px solid var(--line);border-radius:14px;padding:0 12px;min-height:52px}
+  .conv-inwrap:focus-within{border-color:var(--terra);box-shadow:0 0 0 3px var(--terra-soft)}
+  .cur{font-weight:800;color:var(--terra-deep);font-size:14px}
+  .conv-inwrap input{flex:1;min-width:0;width:100%;border:0;background:transparent;font-size:22px;font-weight:750;color:var(--ink);outline:none;padding:10px 0;font-variant-numeric:tabular-nums}
+  .conv-arrow{display:none;align-items:center;justify-content:center;color:var(--muted);font-size:16px;font-weight:800;padding-bottom:14px}
+  .chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px}
+  .chip{min-height:40px;padding:0 13px;border-radius:999px;border:1px solid var(--line);background:var(--paper);font-size:12.5px;font-weight:750;color:var(--ink-2);cursor:pointer}
+  .chip.active{background:var(--terra);border-color:var(--terra);color:#fff}
+  .rate-row{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:14px;padding-top:12px;border-top:1px solid var(--line-2);font-size:12.5px;font-weight:650;color:var(--muted)}
+  .rate-edit{display:inline-flex;align-items:center;gap:6px;color:var(--ink-2);font-weight:700}
+  #rateInput{width:76px;min-height:40px;border:1.5px solid var(--line);border-radius:10px;background:var(--paper-2);text-align:center;font-weight:800;font-size:16px;color:var(--ink);padding:0 6px}
+  #rateInput:focus{outline:none;border-color:var(--terra);box-shadow:0 0 0 3px var(--terra-soft)}
+  .fine{margin:8px 0 0;font-size:11.5px;color:var(--muted);line-height:1.5}
+
+  .price-table{width:100%;border-collapse:collapse}
+  .price-table td{padding:9px 0;border-top:1px solid var(--line-2);vertical-align:middle}
+  .price-table tr:first-child td{border-top:0}
+  .pt-label{font-size:13px;font-weight:700;line-height:1.4}
+  .pt-note{font-size:11px;color:var(--muted);margin-top:1px}
+  .pt-amt{text-align:right;white-space:nowrap;padding-left:10px !important}
+  .pt-ntd{font-size:13px;font-weight:800;font-variant-numeric:tabular-nums}
+  .pt-krw{font-size:11.5px;color:var(--terra-deep);font-weight:750;font-variant-numeric:tabular-nums;margin-top:1px}
+  .menu-tags{margin-top:10px;font-size:12px;font-weight:650;color:var(--ink-2);background:var(--paper-2);border-radius:10px;padding:8px 10px;line-height:1.55}
+
+  .exp-form{display:grid;gap:8px}
+  .exp-form input[type=text]{width:100%;min-height:46px;border:1.5px solid var(--line);border-radius:12px;background:var(--paper-2);padding:0 12px;font-size:16px;color:var(--ink)}
+  .exp-form input[type=text]::placeholder{color:#8E897E}
+  .exp-row{display:flex;gap:8px}
+  .exp-ntd{flex:1;display:flex;align-items:center;gap:4px;min-height:46px;border:1.5px solid var(--line);border-radius:12px;background:var(--paper-2);padding:0 10px;min-width:0}
+  .exp-ntd span{font-weight:800;color:var(--terra-deep);font-size:13px}
+  .exp-ntd input{flex:1;min-width:0;width:100%;border:0;background:transparent;font-size:16px;font-weight:750;outline:none;padding:9px 0;color:var(--ink)}
+  .exp-row select{min-height:46px;border:1.5px solid var(--line);border-radius:12px;background:var(--paper-2);font-size:16px;font-weight:700;color:var(--ink);padding:0 6px;max-width:96px}
+  .btn-add{min-height:46px;padding:0 16px;border-radius:12px;border:0;background:var(--terra);color:#fff;font-size:13.5px;font-weight:750;cursor:pointer;flex:0 0 auto}
+  .btn-add:active{background:var(--terra-deep)}
+  .exp-form input[type=text]:focus,.exp-row select:focus,.exp-ntd:focus-within{outline:none;border-color:var(--terra);box-shadow:0 0 0 3px var(--terra-soft)}
+  .exp-ntd input:focus{box-shadow:none}
+
+  .exp-list{list-style:none;margin:12px 0 0;padding:0}
+  .exp-item{display:flex;align-items:center;gap:8px;padding:10px 0;border-top:1px solid var(--line-2);min-height:48px}
+  .exp-empty{font-size:12.5px;color:var(--muted);padding:14px 0 4px;text-align:center;border-top:1px solid var(--line-2);margin-top:12px}
+  .exp-tag{flex:0 0 auto;font-size:10.5px;font-weight:800;border-radius:7px;padding:3px 7px}
+  .cat-food{background:var(--terra-soft);color:var(--terra-deep)}
+  .cat-transit{background:var(--jade-soft);color:var(--jade-deep)}
+  .cat-shop{background:var(--gold-soft);color:#775110}
+  .cat-fun{background:rgba(70,90,160,.12);color:#33458F}
+  .cat-etc{background:rgba(31,37,41,.08);color:var(--ink-2)}
+  .exp-name{flex:1;min-width:0;font-size:13.5px;font-weight:650;overflow-wrap:anywhere}
+  .exp-amt{text-align:right;line-height:1.25;flex:0 0 auto}
+  .exp-amt b{display:block;font-size:13.5px;font-variant-numeric:tabular-nums}
+  .exp-amt small{display:block;font-size:11px;color:var(--muted);font-variant-numeric:tabular-nums}
+  .exp-del{flex:0 0 auto;width:38px;height:38px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--muted);display:grid;place-items:center;cursor:pointer}
+  .exp-del .ic{width:15px;height:15px}
+  .exp-total{margin-top:10px;border-top:1.5px solid var(--line);padding-top:12px}
+  .exp-total-row{display:flex;align-items:baseline;gap:8px}
+  .exp-total-row span{font-size:12.5px;font-weight:700;color:var(--muted);margin-right:auto}
+  .exp-total-row b{font-size:17px;font-variant-numeric:tabular-nums}
+  .exp-total-row b:last-child{font-size:14px;color:var(--terra-deep)}
+  .split-toggle{display:flex;align-items:center;gap:8px;margin-top:8px;font-size:12.5px;font-weight:650;color:var(--ink-2);cursor:pointer;min-height:40px}
+  .split-toggle input{width:20px;height:20px;accent-color:var(--jade)}
+  .exp-split{margin-top:2px;font-size:13px;color:var(--jade-deep);background:var(--jade-soft);border-radius:10px;padding:8px 10px;font-weight:650}
+  .exp-split b{font-variant-numeric:tabular-nums}
+
+  /* ---------- Phrases ---------- */
+  .phrase-intro p{margin:6px 0 0;font-size:13px;color:var(--ink-2);line-height:1.55}
+  .sec-title{font-family:var(--serif);font-size:21px;margin:4px 0 0;letter-spacing:-.01em}
+  .phrase-list{display:grid;gap:8px}
+  .phrase-card{position:relative;text-align:left;width:100%;border:1px solid var(--line);border-radius:14px;background:#FFFEFB;padding:12px 13px;cursor:pointer;color:var(--ink);transition:border-color .15s}
+  .phrase-card:hover{border-color:rgba(194,73,47,.38)}
+  .phrase-card:active{background:var(--paper-2)}
+  .p-zh{font-family:var(--zh);font-size:19px;font-weight:750;line-height:1.35;padding-right:34px}
+  .p-ko{font-size:13px;font-weight:650;color:var(--ink-2);margin-top:4px}
+  .p-pron{font-size:12px;font-weight:700;color:var(--terra-deep);margin-top:2px}
+  .p-en{font-size:11.5px;color:var(--muted);margin-top:1px;line-height:1.4}
+  .phrase-card::after{content:"⤢";position:absolute;right:11px;top:11px;width:24px;height:24px;border-radius:8px;background:var(--paper-2);display:grid;place-items:center;font-size:12px;color:var(--muted)}
+
+  .phrase-modal{position:fixed;inset:0;z-index:120;background:#FFFDF7;display:flex;flex-direction:column;padding:calc(10px + env(safe-area-inset-top)) 18px calc(16px + env(safe-area-inset-bottom))}
+  .phrase-modal[hidden]{display:none}
+  .phrase-modal.open{animation:pmIn .16s ease}
+  @keyframes pmIn{from{opacity:0}to{opacity:1}}
+  .pm-top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+  .pm-hint{font-size:11.5px;font-weight:800;letter-spacing:.1em;color:var(--muted)}
+  .pm-close{width:48px;height:48px;border-radius:50%;border:1.5px solid rgba(17,17,17,.2);background:#fff;color:#111;display:grid;place-items:center;cursor:pointer}
+  .pm-close .ic{width:22px;height:22px}
+  .pm-body{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:14px;padding:8px 0}
+  .pm-zh{font-family:var(--zh);font-weight:800;color:#0C0F10;line-height:1.25;letter-spacing:.01em;overflow-wrap:anywhere}
+  .pm-zh.size-1{font-size:clamp(46px,min(17.5vw,24vh),170px)}
+  .pm-zh.size-2{font-size:clamp(38px,min(14vw,20vh),150px)}
+  .pm-zh.size-3{font-size:clamp(30px,min(11.5vw,16vh),110px)}
+  .pm-zh.size-4{font-size:clamp(24px,min(9vw,12vh),84px)}
+  .pm-divider{width:52px;height:3px;border-radius:3px;background:rgba(17,17,17,.14)}
+  .pm-pron{font-size:clamp(17px,4.8vw,26px);font-weight:750;color:var(--terra-deep);line-height:1.4}
+  .pm-ko{font-size:clamp(14px,3.8vw,18px);color:var(--ink-2);font-weight:650;line-height:1.45}
+  .pm-en{font-size:clamp(13px,3.4vw,16px);color:var(--muted);line-height:1.45}
+
+  /* ---------- Checklist ---------- */
+  .progress-card{position:sticky;top:56px;z-index:5;background:rgba(255,252,246,.95);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+  .progress-top{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-bottom:8px}
+  .progress-top h2{font-family:var(--serif);font-size:19px;margin:0;letter-spacing:-.01em}
+  #chkCount{font-size:13px;font-weight:800;color:var(--jade-deep);font-variant-numeric:tabular-nums}
+  .progress-bar{height:10px;border-radius:99px;background:var(--paper-2);overflow:hidden;border:1px solid var(--line-2)}
+  .progress-fill{height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,var(--jade) 0%,#3FA595 100%);transition:width .25s ease}
+  .progress-sub{margin-top:7px;font-size:11.5px;color:var(--muted);font-weight:650}
+  .chk-list{display:grid}
+  .chk-item{display:flex;align-items:flex-start;gap:11px;width:100%;padding:11px 2px;border:0;border-top:1px solid var(--line-2);background:transparent;text-align:left;color:var(--ink);cursor:pointer;min-height:48px}
+  .chk-list .chk-item:first-child{border-top:0;padding-top:2px}
+  .chk-box{flex:0 0 auto;width:22px;height:22px;border-radius:7px;border:2px solid rgba(31,37,41,.26);display:grid;place-items:center;margin-top:1px;color:#fff;transition:background .15s}
+  .chk-box .ic{width:14px;height:14px;stroke-width:2.8}
+  .chk-item.done .chk-box{background:var(--jade);border-color:var(--jade)}
+  .chk-text{flex:1;min-width:0}
+  .chk-title{display:block;font-size:14px;font-weight:700;line-height:1.42}
+  .chk-sub{display:block;font-size:12px;color:var(--muted);line-height:1.45;margin-top:1px}
+  .chk-item.done .chk-title{color:var(--muted);text-decoration:line-through;text-decoration-color:rgba(31,37,41,.3)}
+  .chk-done-card{border-style:dashed;background:#FCFAF3}
+  .chk-done-card .chk-item.done .chk-title{text-decoration:none;color:var(--ink-2)}
+  .chk-actions{display:flex;justify-content:center;margin-top:4px}
+  .btn-reset{min-height:46px;padding:0 18px;border-radius:12px;border:1px solid var(--line);background:var(--paper);color:var(--ink-2);font-size:13px;font-weight:750;cursor:pointer}
+  .btn-reset.armed{border-color:var(--terra);color:var(--terra-deep);background:var(--terra-soft)}
+
+  /* ---------- Bottom nav / toast ---------- */
+  .bottom-nav{position:fixed;left:0;right:0;bottom:0;z-index:70;display:flex;background:rgba(255,252,246,.95);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid var(--line);padding:5px 4px calc(5px + env(safe-area-inset-bottom));box-shadow:0 -10px 30px -18px rgba(31,37,41,.35)}
+  .bn-btn{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:54px;border:0;background:transparent;font-size:10.5px;font-weight:750;color:var(--muted);cursor:pointer;border-radius:12px;padding:4px 0;position:relative}
+  .bn-btn .ic{width:22px;height:22px}
+  .bn-btn.active{color:var(--terra-deep)}
+  .bn-btn.active .ic{color:var(--terra)}
+  .bn-btn.active::before{content:"";position:absolute;top:-5px;width:22px;height:3px;border-radius:0 0 3px 3px;background:var(--terra)}
+
+  .toast{position:fixed;left:50%;bottom:calc(84px + env(safe-area-inset-bottom));transform:translate(-50%,12px);background:var(--ink);color:var(--paper);font-size:13px;font-weight:650;padding:10px 16px;border-radius:999px;box-shadow:0 10px 30px -8px rgba(0,0,0,.4);opacity:0;pointer-events:none;transition:opacity .18s,transform .18s;z-index:200;max-width:calc(100vw - 32px);text-align:center}
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+
+  /* ---------- Desktop ---------- */
+  @media (min-width:560px){
+    .conv{grid-template-columns:1fr 34px 1fr;align-items:end}
+    .conv-arrow{display:flex}
+    .spot-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (min-width:720px){
+    .phrase-list{grid-template-columns:1fr 1fr}
+    .card{padding:20px}
+    .ribbon{margin:-20px -20px 14px}
+    .perf{margin:14px -20px}
+  }
+  @media (min-width:880px){
+    .tabs{display:flex}
+    .bottom-nav{display:none}
+    .wrap{padding:24px 24px 64px}
+    .toast{bottom:28px}
+    .hero-title{font-size:44px}
+  }
+</style>
+</head>
+<body>
+
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+
+<!-- Inline SVG sprite (zero external assets) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="M3.5 11.2 12 4l8.5 7.2"/><path d="M5.8 9.8V20h12.4V9.8"/></symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></symbol>
+    <symbol id="i-calc" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2.6"/><path d="M8.5 7.5h7"/><path d="M8.5 12h.01M12 12h.01M15.5 12h.01M8.5 16h.01M12 16h.01M15.5 16h.01"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M20 12.2a7.5 7.5 0 0 1-10.9 6.6L4 20l1.3-4.8A7.5 7.5 0 1 1 20 12.2z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="m8.2 12.4 2.6 2.6 5-5.4"/></symbol>
+    <symbol id="i-tick" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8.5" y="8.5" width="11" height="11" rx="2.2"/><path d="M5.5 15.5v-9a2 2 0 0 1 2-2h9"/></symbol>
+    <symbol id="i-ext" viewBox="0 0 24 24"><path d="M13.5 4.5h6v6M19.5 4.5l-9 9M17 13.5V18a1.5 1.5 0 0 1-1.5 1.5H5A1.5 1.5 0 0 1 3.5 18V7.5A1.5 1.5 0 0 1 5 6h4.5"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5.2 4h3.4l1.7 4.3-2.2 1.4a11.6 11.6 0 0 0 4.7 4.7l1.4-2.2L18.5 14v3.4a1.8 1.8 0 0 1-1.9 1.8A15.2 15.2 0 0 1 3.4 5.9 1.8 1.8 0 0 1 5.2 4z"/></symbol>
+    <symbol id="i-bus" viewBox="0 0 24 24"><rect x="4.5" y="4" width="15" height="13.5" rx="2.5"/><path d="M4.5 10.5h15M7.5 14h1.5M15 14h1.5"/><circle cx="7.8" cy="18.8" r="1.4"/><circle cx="16.2" cy="18.8" r="1.4"/></symbol>
+    <symbol id="i-plane" viewBox="0 0 24 24"><path d="M20.5 3.5 3.5 10.6l6.2 2.4 2.3 6.1z"/><path d="M20.5 3.5 9.7 13"/></symbol>
+    <symbol id="i-train" viewBox="0 0 24 24"><rect x="5.5" y="3" width="13" height="14.5" rx="3"/><path d="M5.5 10.5h13M8.5 21l1.8-3.5M15.5 21l-1.8-3.5"/><path d="M9 14h.01M15 14h.01"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol>
+    <symbol id="i-warn" viewBox="0 0 24 24"><path d="M12 3.8 21.2 20H2.8z"/><path d="M12 9.5v4.5"/><path d="M12 17h.01"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m5.5 5.5 13 13M18.5 5.5l-13 13"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4.5 7h15M9.5 7V4.5h5V7M6.8 7l.9 12.5h8.6L17.2 7M10.2 11v5M13.8 11v5"/></symbol>
+  </defs>
+</svg>
+
+<header class="topbar">
+  <div class="topbar-in">
+    <div class="brand"><span class="flag" aria-hidden="true">🇹🇼</span><span class="brand-t">타이베이</span><span class="brand-d">· 12/28~30</span></div>
+    <nav class="tabs" id="topTabs" aria-label="주요 메뉴">
+      <button type="button" class="tab-btn active" data-tab="home">홈</button>
+      <button type="button" class="tab-btn" data-tab="schedule">일정</button>
+      <button type="button" class="tab-btn" data-tab="calc">계산기</button>
+      <button type="button" class="tab-btn" data-tab="phrase">회화</button>
+      <button type="button" class="tab-btn" data-tab="check">체크</button>
+    </nav>
+    <span class="dday" id="ddayBadge">D-8</span>
+  </div>
+</header>
+
+<main class="wrap" id="main">
+
+  <!-- ================= HOME ================= -->
+  <section class="panel active" id="panel-home" role="tabpanel" aria-label="홈">
+    <div class="hero card">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow">First trip to Taiwan · 2박 3일</div>
+          <h1 class="hero-title">타이베이,<br>2박 3일</h1>
+          <p class="hero-sub">2026.12.28(월) – 12.30(수) · 손현수 · 이다빈</p>
+        </div>
+        <div class="count-box">
+          <div class="count-label" id="countLabel">출발까지</div>
+          <div class="count-num" id="countNum">D-8</div>
+          <div class="count-sub" id="countSub">12월 28일(월) 08:45 청주 출발</div>
+        </div>
+      </div>
+      <div class="hero-next"><svg class="ic"><use href="#i-clock"/></svg><span id="heroNextText"></span></div>
+      <div class="hero-facts">
+        <span class="hfact">✈️ 에어로케이 RF511 · RF512</span>
+        <span class="hfact">🏨 明日大飯店 · 시먼역 6번 출구 도보 2분</span>
+        <span class="hfact">💱 1 TWD = 40.6원 기준</span>
+      </div>
+    </div>
+
+    <div class="sec-head"><h2>예약 정보</h2><span class="sec-sub">값을 누르면 복사돼요</span></div>
+
+    <!-- Outbound -->
+    <article class="card ticket">
+      <div class="ribbon"></div>
+      <div class="card-top">
+        <span class="pill pill-terra">가는 편 · 12/28(월)</span>
+        <span class="flight-name">에어로케이 <b>RF511</b></span>
+        <span class="pill pill-jade">온라인 체크인 가능</span>
+      </div>
+      <div class="trip-row">
+        <div class="port"><div class="port-code">CJJ</div><div class="port-time">08:45</div><div class="port-name">청주공항</div></div>
+        <div class="trip-mid"><div class="trip-dur">약 2시간 45분</div><div class="trip-line"><span></span><svg class="ic"><use href="#i-plane"/></svg><span></span></div><div class="trip-dir">직항</div></div>
+        <div class="port right"><div class="port-code">TPE</div><div class="port-time">10:30</div><div class="port-name">타오위안 T1</div></div>
+      </div>
+      <div class="perf" aria-hidden="true"></div>
+      <div class="pnr-grid">
+        <button type="button" class="copy-chip" data-copy="F2B93V" data-label="손현수 PNR (RF511)"><span class="cc-k">손현수 PNR</span><span class="cc-v">F2B93V</span><svg class="ic"><use href="#i-copy"/></svg></button>
+        <button type="button" class="copy-chip" data-copy="MQ2A2R" data-label="이다빈 PNR (RF511)"><span class="cc-k">이다빈 PNR</span><span class="cc-v">MQ2A2R</span><svg class="ic"><use href="#i-copy"/></svg></button>
+        <button type="button" class="copy-chip" data-copy="1400831292743443" data-label="트립닷컴 예약번호"><span class="cc-k">트립닷컴 예약번호</span><span class="cc-v">1400831292743443</span><svg class="ic"><use href="#i-copy"/></svg></button>
+      </div>
+      <ul class="ticket-notes">
+        <li>온라인 체크인: 출발 <b>24시간 전 ~ 3시간 전</b> (12/27 08:45 오픈) · 표시 시간은 현지 시각</li>
+        <li>수하물: 위탁 15kg + 기내 10kg · 보조배터리는 기내 휴대 전용</li>
+        <li>PNR 4개: 손현수 F2B93V / BN36VA · 이다빈 MQ2A2R / V2APV4</li>
+      </ul>
+    </article>
+
+    <!-- Return -->
+    <article class="card ticket ticket-return">
+      <div class="ribbon"></div>
+      <div class="card-top">
+        <span class="pill pill-ink">오는 편 · 12/30(수)</span>
+        <span class="flight-name">에어로케이 <b>RF512</b></span>
+        <span class="pill pill-gold">공항 카운터 수속</span>
+      </div>
+      <div class="trip-row">
+        <div class="port"><div class="port-code">TPE</div><div class="port-time">11:30</div><div class="port-name">타오위안 T1</div></div>
+        <div class="trip-mid"><div class="trip-dur">약 2시간 30분</div><div class="trip-line"><span></span><svg class="ic"><use href="#i-plane"/></svg><span></span></div><div class="trip-dir">직항</div></div>
+        <div class="port right"><div class="port-code">CJJ</div><div class="port-time">15:00</div><div class="port-name">청주공항</div></div>
+      </div>
+      <div class="perf" aria-hidden="true"></div>
+      <div class="pnr-grid">
+        <button type="button" class="copy-chip" data-copy="BN36VA" data-label="손현수 PNR (RF512)"><span class="cc-k">손현수 PNR</span><span class="cc-v">BN36VA</span><svg class="ic"><use href="#i-copy"/></svg></button>
+        <button type="button" class="copy-chip" data-copy="V2APV4" data-label="이다빈 PNR (RF512)"><span class="cc-k">이다빈 PNR</span><span class="cc-v">V2APV4</span><svg class="ic"><use href="#i-copy"/></svg></button>
+      </div>
+      <ul class="ticket-notes">
+        <li>해외 출발이라 <b>온라인 체크인 불가</b> → 타오위안 T1 에어로케이 카운터에서만 수속</li>
+        <li>수하물: 위탁 15kg + 기내 10kg · 08:30~09:00 공항 도착 권장 · 현지 시각 기준</li>
+      </ul>
+    </article>
+
+    <!-- Hotel -->
+    <article class="card">
+      <div class="card-top"><span class="pill pill-terra">숙소 · 2박</span><span class="card-meta">시먼역 6번 출구 도보 2분</span></div>
+      <h3 class="hotel-name">明日大飯店 <span>Tomorrow Hotel</span></h3>
+      <div class="addr-box">
+        <span class="addr-zh">台北市萬華區成都路23號</span>
+        <button type="button" class="copy-chip small" data-copy="台北市萬華區成都路23號" data-label="호텔 중문 주소"><span class="cc-k">중문 주소 복사</span><svg class="ic"><use href="#i-copy"/></svg></button>
+      </div>
+      <div class="kv">
+        <div class="kv-row"><span class="kv-k">영문 주소</span><span class="kv-v">No. 23, Chengdu Rd, Wanhua District, Taipei City, Taiwan</span></div>
+        <div class="kv-row"><span class="kv-k">아고다 예약</span><span class="kv-v"><button type="button" class="copy-chip small" data-copy="1789354114" data-label="아고다 예약번호"><span class="cc-v">1789354114</span><svg class="ic"><use href="#i-copy"/></svg></button> <span class="muted" style="font-size:12px">Kakao Pay 결제</span></span></div>
+        <div class="kv-row"><span class="kv-k">객실</span><span class="kv-v">Double Economy × 2객실 (각자 1방 · 약 8㎡) · 전용 욕실·샤워실 · 비데 없음</span></div>
+        <div class="kv-row"><span class="kv-k">포함</span><span class="kv-v">무료 Wi-Fi · 생수 · 조식 불포함</span></div>
+        <div class="kv-row"><span class="kv-k">요청사항</span><span class="kv-v">고층 · 조용한 방 · 여행 가방 보관</span></div>
+        <div class="kv-row"><span class="kv-k">무료 취소</span><span class="kv-v"><b class="hl">2026-12-25 전</b></span></div>
+        <div class="kv-row"><span class="kv-k">숙박</span><span class="kv-v">12/28 체크인 – 12/30 체크아웃 · 체크인 15:00 이후</span></div>
+      </div>
+      <div class="note-warn"><svg class="ic"><use href="#i-warn"/></svg><span>2025년 대만 규정으로 칫솔·치약·면도기 등 <b>일회용 어메니티가 제공되지 않아요.</b> 꼭 챙겨 가세요.</span></div>
+      <div class="link-row">
+        <a class="btn-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Tomorrow%20Hotel%20No.%2023%20Chengdu%20Rd%20Wanhua%20District%20Taipei">호텔 지도 보기 <svg class="ic"><use href="#i-ext"/></svg></a>
+      </div>
+    </article>
+
+    <!-- Pre-trip stay -->
+    <article class="card">
+      <div class="card-top"><span class="pill pill-ink">12/27 전날 숙소</span><span class="pill pill-gold">예약 확인 필요</span></div>
+      <h3 class="hotel-name">청주 NU 이틀 HOTEL <span>약 34,000원</span></h3>
+      <p class="note-line">예약 완료 여부는 <b>아직 확인되지 않았어요.</b> 여기어때 링크만 받아 둔 상태예요.</p>
+      <div class="kv">
+        <div class="kv-row"><span class="kv-k">오송역 → 숙소</span><span class="kv-v">14.1km · 택시 약 28분 (14,500~16,000원) / 509번 버스 약 40분 (2,050원)</span></div>
+        <div class="kv-row"><span class="kv-k">숙소 → 공항</span><span class="kv-v">12.7km · 택시 약 31분 (13,500~15,000원) · <b class="hl">12/28 06:10 출발</b></span></div>
+      </div>
+      <div class="link-row">
+        <a class="btn-link" target="_blank" rel="noopener" href="https://www.yeogi.com/domestic-accommodations/66723?checkIn=2026-12-27&amp;checkOut=2026-12-28">여기어때 숙소 페이지 <svg class="ic"><use href="#i-ext"/></svg></a>
+      </div>
+    </article>
+
+    <div class="sec-head"><h2>날씨 &amp; 준비</h2><span class="sec-sub">12/28 도착일 기준</span></div>
+
+    <!-- Weather -->
+    <article class="card">
+      <div class="card-top"><span class="pill pill-jade">Day 1 날씨</span><span class="card-meta">Apple Weather · 12/28 타이베이</span></div>
+      <div class="wx-main">
+        <div class="wx-ico" aria-hidden="true">☀️</div>
+        <div>
+          <div class="wx-cond">대체로 맑음</div>
+          <div class="wx-temps"><b>9°</b><span>/ 19°</span></div>
+        </div>
+      </div>
+      <div class="wx-bar" aria-hidden="true"><span class="t">9°</span><div class="wx-track"></div><span class="t hi">19°</span></div>
+      <div class="wx-chips"><span>일교차 10°C</span><span>강수 24%</span><span>일몰 17:13</span></div>
+      <p class="wx-note">지우펀 산지는 더 쌀쌀하고 바람·비 변수가 있어요. 얇은 겉옷과 작은 우산을 챙기세요.</p>
+    </article>
+
+    <!-- Reminders -->
+    <article class="card">
+      <div class="card-top"><span class="pill pill-terra">꼭 기억할 것</span><span class="card-meta">출국 전 체크</span></div>
+      <ul class="rem-list">
+        <li><span class="rem-ico" aria-hidden="true">🛂</span><div><b>TWAC 온라인 입국신고서</b><span>출국 7일 전인 <b>2026-12-21</b>부터 공식 사이트에서 무료 작성</span></div></li>
+        <li><span class="rem-ico" aria-hidden="true">✅</span><div><b>eSIM · 여행자 보험</b><span>구매 완료 — 설치 방법과 보험 증권은 미리 캡처해 두기</span></div></li>
+        <li><span class="rem-ico" aria-hidden="true">💳</span><div><b>카카오뱅크 트래블 체크카드 (Visa)</b><span>애플페이 미지원(2027년 1분기 예정) → <b>실물 카드 필수</b>. 외화통장 개설 확인. 2027-12-31까지 해외 결제 수수료·월 5회 ATM 출금 수수료 면제</span></div></li>
+        <li><span class="rem-ico" aria-hidden="true">💵</span><div><b>소액 현금 10~15만 원 상당</b><span>야시장·노점·이지카드 충전은 현금이 편해요</span></div></li>
+        <li><span class="rem-ico" aria-hidden="true">🔌</span><div><b>110V 11자형 돼지코 · 멀티탭</b><span>보조배터리는 기내 반입 전용 (위탁 불가)</span></div></li>
+        <li><span class="rem-ico" aria-hidden="true">🧳</span><div><b>호텔 무료 취소 12/25 전</b><span>칫솔·치약·면도기 등 일회용 어메니티는 지참 (호텔 미제공)</span></div></li>
+        <li><span class="rem-ico" aria-hidden="true">🛫</span><div><b>체크인</b><span>RF511은 온라인 체크인(출발 24h~3h 전) · RF512는 해외 출발이라 공항 카운터 수속만</span></div></li>
+      </ul>
+    </article>
+
+    <!-- Emergency -->
+    <article class="card" id="emergency">
+      <div class="card-top"><span class="pill pill-jade">긴급 연락처</span><span class="card-meta">탭하면 전화 연결</span></div>
+      <div class="em-list">
+        <a class="em-row" href="tel:110"><span class="em-txt"><b>대만 경찰</b><span>Police</span></span><span class="em-num big">110 <svg class="ic"><use href="#i-phone"/></svg></span></a>
+        <a class="em-row" href="tel:119"><span class="em-txt"><b>구급 · 소방</b><span>Ambulance · Fire</span></span><span class="em-num big">119 <svg class="ic"><use href="#i-phone"/></svg></span></a>
+        <a class="em-row" href="tel:+886227588320"><span class="em-txt"><b>주타이베이 대한민국 대표부</b><span>근무시간 월–금 08:30–17:30</span></span><span class="em-num">+886-2-2758-8320 <svg class="ic"><use href="#i-phone"/></svg></span></a>
+        <a class="em-row" href="tel:+886912069230"><span class="em-txt"><b>대표부 긴급전화</b><span>평일 18시~익일 09시 · 공휴일 24시간</span></span><span class="em-num">+886-912-069-230 <svg class="ic"><use href="#i-phone"/></svg></span></a>
+        <a class="em-row" href="tel:+82232100404"><span class="em-txt"><b>외교부 영사콜센터</b><span>24시간 · 한국어 상담</span></span><span class="em-num">+82-2-3210-0404 <svg class="ic"><use href="#i-phone"/></svg></span></a>
+      </div>
+      <div class="link-row">
+        <a class="btn-link" target="_blank" rel="noopener" href="https://overseas.mofa.go.kr/tw-ko/index.do">주타이베이 대한민국 대표부 공식 홈페이지 <svg class="ic"><use href="#i-ext"/></svg></a>
+      </div>
+    </article>
+  </section>
+
+  <!-- ================= SCHEDULE ================= -->
+  <section class="panel" id="panel-schedule" role="tabpanel" aria-label="일정">
+    <div class="day-pills" id="dayPills" role="tablist" aria-label="날짜 선택"></div>
+    <div id="dayView"></div>
+  </section>
+
+  <!-- ================= CALCULATOR ================= -->
+  <section class="panel" id="panel-calc" role="tabpanel" aria-label="계산기">
+    <article class="card">
+      <div class="card-top"><span class="pill pill-terra">환전 계산기</span><span class="card-meta">NTD ↔ KRW</span></div>
+      <div class="conv">
+        <label class="conv-field"><span>대만 달러 (NTD)</span>
+          <div class="conv-inwrap"><span class="cur">NT$</span><input id="ntdInput" type="number" inputmode="decimal" min="0" step="any" value="100" aria-label="대만 달러" /></div>
+        </label>
+        <div class="conv-arrow" aria-hidden="true">⇄</div>
+        <label class="conv-field"><span>한국 원화 (KRW)</span>
+          <div class="conv-inwrap"><span class="cur">₩</span><input id="krwInput" type="number" inputmode="numeric" min="0" step="any" value="4060" aria-label="한국 원화" /></div>
+        </label>
+      </div>
+      <div class="chips" id="ntdChips" aria-label="빠른 금액">
+        <button type="button" class="chip" data-ntd="60">NT$60</button>
+        <button type="button" class="chip" data-ntd="90">NT$90</button>
+        <button type="button" class="chip" data-ntd="100">NT$100</button>
+        <button type="button" class="chip" data-ntd="180">NT$180</button>
+        <button type="button" class="chip" data-ntd="250">NT$250</button>
+        <button type="button" class="chip" data-ntd="500">NT$500</button>
+        <button type="button" class="chip" data-ntd="1000">NT$1,000</button>
+      </div>
+      <div class="rate-row"><span>적용 환율</span><span class="rate-edit">1 TWD = <input id="rateInput" type="number" step="0.1" min="1" inputmode="decimal" value="40.6" aria-label="환율" /> 원</span></div>
+      <p class="fine">2026-12-19 환율 기준 1 TWD ≈ 40.6원 · 수정하면 이 기기에 저장돼요</p>
+    </article>
+
+    <article class="card">
+      <div class="card-top"><span class="pill pill-jade">현지 물가 참고</span><span class="card-meta">환율 자동 반영</span></div>
+      <table class="price-table">
+        <tbody id="priceBody"></tbody>
+      </table>
+      <div class="menu-tags"><b>야시장 단골 메뉴</b> — 후추빵 · 왕지파이 · 굴전 · 곱창국수 · 고구마볼 · 버블티</div>
+      <p class="fine">야시장·노점은 <b>현금 필수</b>. 금액은 참고 범위예요.</p>
+    </article>
+
+    <article class="card">
+      <div class="card-top"><span class="pill pill-gold">여행 가계부</span><span class="card-meta" id="expCount">0건</span></div>
+      <form id="expForm" class="exp-form" autocomplete="off" novalidate>
+        <input id="expName" type="text" placeholder="지출 항목 (예: 후추빵)" maxlength="40" aria-label="지출 항목" />
+        <div class="exp-row">
+          <div class="exp-ntd"><span>NT$</span><input id="expNtd" type="number" inputmode="decimal" placeholder="0" min="0" step="any" aria-label="NTD 금액" /></div>
+          <select id="expCat" aria-label="카테고리">
+            <option value="식비">식비</option>
+            <option value="교통">교통</option>
+            <option value="쇼핑">쇼핑</option>
+            <option value="관광">관광</option>
+            <option value="기타">기타</option>
+          </select>
+          <button type="submit" class="btn-add">추가</button>
+        </div>
+      </form>
+      <ul id="expList" class="exp-list" aria-live="polite"></ul>
+      <div class="exp-total">
+        <div class="exp-total-row"><span>합계</span><b id="expTotalNtd">NT$0</b><b id="expTotalKrw">0원</b></div>
+        <label class="split-toggle"><input type="checkbox" id="splitToggle" /> <span>2명 나눠 내기 (손현수 · 이다빈)</span></label>
+        <div class="exp-split" id="expSplit" hidden>1인당 <b id="splitNtd">NT$0</b> · <b id="splitKrw">0원</b></div>
+      </div>
+    </article>
+  </section>
+
+  <!-- ================= PHRASE ================= -->
+  <section class="panel" id="panel-phrase" role="tabpanel" aria-label="회화">
+    <div class="card phrase-intro">
+      <div class="eyebrow">Survival Chinese · 번체자</div>
+      <h2 class="sec-title">가장 많이 쓸 카드만 모았어요</h2>
+      <p>카드를 누르면 <b>화면 가득 크게</b> 떠서 현지인에게 그대로 보여줄 수 있어요. 타이베이는 번체자를 씁니다.</p>
+    </div>
+    <div id="phraseGroups"></div>
+  </section>
+
+  <!-- ================= CHECK ================= -->
+  <section class="panel" id="panel-check" role="tabpanel" aria-label="체크리스트">
+    <article class="card progress-card">
+      <div class="progress-top"><h2>출국 전 체크리스트</h2><span id="chkCount">0 / 0 완료</span></div>
+      <div class="progress-bar" role="progressbar" aria-label="체크 진행률" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="chkBar"><div class="progress-fill" id="chkFill"></div></div>
+      <div class="progress-sub" id="chkSub">체크한 내용은 이 기기에 자동 저장돼요</div>
+    </article>
+    <div id="chkGroups"></div>
+    <div class="chk-actions"><button type="button" id="chkReset" class="btn-reset">체크 초기화</button></div>
+  </section>
+</main>
+
+<nav class="bottom-nav" aria-label="하단 메뉴">
+  <button type="button" class="bn-btn tab-btn active" data-tab="home"><svg class="ic"><use href="#i-home"/></svg><span>홈</span></button>
+  <button type="button" class="bn-btn tab-btn" data-tab="schedule"><svg class="ic"><use href="#i-cal"/></svg><span>일정</span></button>
+  <button type="button" class="bn-btn tab-btn" data-tab="calc"><svg class="ic"><use href="#i-calc"/></svg><span>계산기</span></button>
+  <button type="button" class="bn-btn tab-btn" data-tab="phrase"><svg class="ic"><use href="#i-chat"/></svg><span>회화</span></button>
+  <button type="button" class="bn-btn tab-btn" data-tab="check"><svg class="ic"><use href="#i-check"/></svg><span>체크</span></button>
+</nav>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- Full-screen phrase modal (show-to-local) -->
+<div class="phrase-modal" id="phraseModal" hidden role="dialog" aria-modal="true" aria-labelledby="pmZh">
+  <div class="pm-top">
+    <span class="pm-hint">현지인에게 이 화면을 보여주세요</span>
+    <button type="button" class="pm-close" id="pmClose" aria-label="닫기"><svg class="ic"><use href="#i-close"/></svg></button>
+  </div>
+  <div class="pm-body">
+    <div class="pm-zh size-2" id="pmZh"></div>
+    <div class="pm-divider" aria-hidden="true"></div>
+    <div class="pm-pron" id="pmPron"></div>
+    <div class="pm-ko" id="pmKo"></div>
+    <div class="pm-en" id="pmEn"></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  'use strict';
+
+  var $ = function(s, r){ return (r || document).querySelector(s); };
+  var $$ = function(s, r){ return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
+
+  var store = {
+    get: function(k, fb){ try{ var v = localStorage.getItem(k); return v == null ? fb : JSON.parse(v); }catch(e){ return fb; } },
+    set: function(k, v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} }
+  };
+  function esc(s){ return String(s == null ? '' : s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;'); }
+  function fmt(n){ return Math.round(n).toLocaleString('ko-KR'); }
+  function fmtNtd(v){ return (Math.round(v * 10) / 10).toLocaleString('ko-KR'); }
+  function mapQ(q){ return 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(q); }
+
+  /* ---------------- Toast & copy ---------------- */
+  var toastTimer = null;
+  function showToast(msg){
+    var t = $('#toast'); if(!t) return;
+    t.textContent = msg;
+    t.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ t.classList.remove('show'); }, 1900);
+  }
+  function copyText(text, label){
+    var done = function(ok){ showToast(ok ? ('복사했어요 · ' + (label || text)) : ('복사가 안 됐어요: ' + text)); };
+    var fallback = function(){
+      var ok = false;
+      try{
+        var ta = document.createElement('textarea');
+        ta.value = text; ta.setAttribute('readonly', '');
+        ta.style.cssText = 'position:fixed;left:-9999px;top:0;opacity:0';
+        document.body.appendChild(ta); ta.focus(); ta.select(); ta.setSelectionRange(0, text.length);
+        ok = document.execCommand('copy');
+        document.body.removeChild(ta);
+      }catch(e){ ok = false; }
+      done(ok);
+    };
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(text).then(function(){ done(true); }, fallback);
+    } else {
+      fallback();
+    }
+  }
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest ? e.target.closest('[data-copy]') : null;
+    if (btn) copyText(btn.getAttribute('data-copy'), btn.getAttribute('data-label'));
+  });
+
+  /* ---------------- Date / countdown (KST) ---------------- */
+  var START = Date.UTC(2026, 11, 28), END = Date.UTC(2026, 11, 30);
+  function kstDayUtc(){
+    try{
+      var parts = new Intl.DateTimeFormat('en-US', { timeZone: 'Asia/Seoul', year: 'numeric', month: '2-digit', day: '2-digit' }).formatToParts(new Date());
+      var y = 0, m = 0, d = 0;
+      parts.forEach(function(p){ if(p.type === 'year') y = +p.value; else if(p.type === 'month') m = +p.value; else if(p.type === 'day') d = +p.value; });
+      if (y && m && d) return Date.UTC(y, m - 1, d);
+    }catch(e){}
+    var n = new Date();
+    return Date.UTC(n.getFullYear(), n.getMonth(), n.getDate());
+  }
+  function dayUtc(m, dd){ return Date.UTC(2026, m - 1, dd); }
+
+  function initCountdown(){
+    var today = kstDayUtc();
+    var diff = Math.round((START - today) / 86400000);
+    var badge = $('#ddayBadge'), label = $('#countLabel'), num = $('#countNum'), sub = $('#countSub'), next = $('#heroNextText');
+    if (diff > 0) {
+      badge.textContent = 'D-' + diff;
+      label.textContent = '출발까지';
+      num.textContent = 'D-' + diff;
+      sub.textContent = '12월 28일(월) 08:45 청주 출발';
+    } else if (diff === 0) {
+      badge.textContent = 'D-DAY';
+      label.textContent = '출발일';
+      num.textContent = 'D-DAY';
+      sub.textContent = '오늘 08:45 청주 출발 · 10:30 타오위안 도착';
+    } else if (today <= END) {
+      var dayNo = Math.round((today - START) / 86400000) + 1;
+      badge.textContent = '여행 중';
+      label.textContent = '여행 ' + dayNo + '일차';
+      num.textContent = 'DAY ' + dayNo;
+      sub.textContent = dayNo === 2 ? '오늘은 지우펀 · 965번 막차 21:00' : '오늘 11:30 타오위안 출발';
+    } else {
+      badge.textContent = '여행 완료';
+      label.textContent = '첫 대만 여행';
+      num.textContent = '완료';
+      sub.textContent = '12.28 – 12.30 · 2박 3일';
+    }
+
+    var msg;
+    if (today < dayUtc(12, 21)) msg = '12/21(월) — TWAC 온라인 입국신고서 작성 오픈 (출국 7일 전)';
+    else if (today < dayUtc(12, 25)) msg = 'TWAC 작성하기 · 12/25 전 호텔 무료 취소 기한 확인';
+    else if (today < dayUtc(12, 27)) msg = '12/27(일) 08:45 — RF511 온라인 체크인 오픈';
+    else if (today < dayUtc(12, 28)) msg = '내일 06:10 숙소 출발 · 08:45 청주공항 출발 (RF511)';
+    else if (today === dayUtc(12, 28)) msg = '오늘 08:45 청주 출발 → 10:30 타오위안 T1 → 공항철도 A12 → A1 → 시먼역';
+    else if (today === dayUtc(12, 29)) msg = '오늘은 지우펀 — 965번 직행버스 · 막차 21:00 전에 복귀';
+    else if (today === dayUtc(12, 30)) msg = '오늘 11:30 타오위안 T1 출발 (RF512) · 08:30~09:00 공항 도착';
+    else msg = '여행 완료 — 남은 지출은 계산기에서 정리해 보세요';
+    if (next) next.textContent = msg;
+  }
+
+  /* ---------------- Tabs ---------------- */
+  var TAB_KEY = 'tw_tab_v1';
+  var TAB_IDS = ['home', 'schedule', 'calc', 'phrase', 'check'];
+  function activateTab(tab, opts){
+    if (TAB_IDS.indexOf(tab) < 0) tab = 'home';
+    $$('.panel').forEach(function(p){ p.classList.toggle('active', p.id === 'panel-' + tab); });
+    $$('.tab-btn').forEach(function(b){
+      var on = b.getAttribute('data-tab') === tab;
+      b.classList.toggle('active', on);
+      if (on) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current');
+    });
+    try{ sessionStorage.setItem(TAB_KEY, tab); }catch(e){}
+    if (!opts || !opts.noScroll) window.scrollTo(0, 0);
+  }
+  $$('.tab-btn').forEach(function(b){
+    b.addEventListener('click', function(){ activateTab(b.getAttribute('data-tab')); });
+  });
+  document.addEventListener('click', function(e){
+    var g = e.target.closest ? e.target.closest('[data-goto]') : null;
+    if (g) activateTab(g.getAttribute('data-goto'));
+  });
+
+  /* ---------------- Schedule data ---------------- */
+  var HOTEL_MAP = mapQ('Tomorrow Hotel No. 23 Chengdu Rd Wanhua District Taipei');
+  var TAIWRIP_965 = 'https://www.taiwantrip.com.tw/Frontend/Bustime/TimeTable/R0111';
+
+  var DAYS = [
+    {
+      id: 'd0', pill: '12/27 전날', eyebrow: 'Day 0 · 12.27 (일)', title: '청주공항 전날', date: '12.27 (일)',
+      summary: '오송역에서 청주 숙소로 → 다음 날 06:10 숙소 출발. 호텔 예약 완료 여부는 아직 확인 전이에요.',
+      bus: null,
+      items: [
+        { time: '08:45', title: 'RF511 온라인 체크인 오픈', tag: '항공', desc: '출발 24시간 전 ~ 3시간 전 사이에 온라인 체크인을 할 수 있어요. (12/28 08:45 출발 기준)' },
+        { time: '오후', title: '오송역 → 청주 NU 이틀 HOTEL', desc: '약 34,000원 · <b>예약 완료 여부 미확인</b>',
+          steps: ['오송역 → 숙소 14.1km', '택시 약 28분 · 14,500~16,000원', '또는 509번 버스 약 40분 · 2,050원'],
+          warn: '여기어때 링크만 받아 둔 상태라 예약이 됐는지 아직 확인되지 않았어요. 출발 전에 예약 내역을 꼭 확인하세요.',
+          links: [{ label: '숙소 페이지 (여기어때) ↗', url: 'https://www.yeogi.com/domestic-accommodations/66723?checkIn=2026-12-27&checkOut=2026-12-28' }] },
+        { time: '저녁', title: '짐 최종 점검 & 일찍 자기', desc: '여권 · 트래블 체크카드 실물 · 현금 · 보조배터리(기내 가방)를 먼저 챙겨 두세요. 내일 06:10 출발이에요.' }
+      ],
+      spots: []
+    },
+    {
+      id: 'd1', pill: 'Day 1 · 12/28', eyebrow: 'Day 1 · 12.28 (월)', title: '도착 & 시먼딩', date: '12.28 (월)',
+      summary: '청주 08:45 출발 → 타오위안 T1 10:30 도착 → 공항철도 + 반난선으로 시먼역 → 숙소에 짐 맡기고 시먼딩 산책.',
+      bus: null,
+      items: [
+        { time: '06:10', title: '숙소 출발 → 청주공항', desc: '청주 NU 이틀 HOTEL → 청주공항 12.7km', steps: ['숙소 06:10 출발', '택시 약 31분 · 13,500~15,000원', '청주공항 도착'], transit: true },
+        { time: '08:45', title: '에어로케이 RF511 청주(CJJ) 출발', tag: '항공', flight: true, desc: '10:30 타오위안(TPE) T1 도착 · 약 2시간 45분<br>온라인 체크인: 출발 24h~3h 전 (12/27 08:45 오픈)<br>위탁 15kg + 기내 10kg · PNR 손현수 F2B93V / 이다빈 MQ2A2R' },
+        { time: '10:30', title: '타오위안 공항 T1 도착', desc: '입국 수속 · 수하물 찾기 · 이지카드 구매/충전 · 소액 환전. 야시장·노점은 현금 필수!' },
+        { time: '11:20', title: '공항철도 직행 A12 → A1 타이베이역 → 시먼역', transit: true, desc: '총 약 55~60분 · 약 NT$180 (약 7,300원)',
+          steps: ['A12 공항 T1 승차 (공항철도 직행)', '약 35분 → A1 타이베이역', '반난선(파란선) 1정거장 → 시먼역'] },
+        { time: '12:30', title: '明日大飯店에 짐 보관', desc: '시먼역 6번 출구 도보 2분. 체크인은 15:00 이후라 프런트에 짐을 먼저 맡겨요. (고층·조용한 방·가방 보관 요청해 둠)',
+          links: [{ label: '숙소 지도 ↗', url: HOTEL_MAP }] },
+        { time: '13:00', title: '점심 — 시먼딩 우육면 · 곱창국수', desc: '짐 맡기고 바로 먹기 좋은 시먼딩 도보권. 메뉴 1개 평균 NT$60~80.' },
+        { time: '14:30', title: '시먼홍러우 → 보피랴오 역사거리', desc: '붉은 벽돌 홍러우 광장과 옛 벽돌 골목 산책. 아래 “사진 스팟 아이디어”에 지도 링크를 모았어요.',
+          links: [{ label: '시먼홍러우 ↗', url: mapQ('西門紅樓 台北') }, { label: '보피랴오 역사거리 ↗', url: mapQ('剝皮寮歷史街區') }] },
+        { time: '16:30', title: '취향대로 시내 한 곳 더', desc: '화산 1914 문화창의산업원구 · 디화제 · 츠펑제 · 융캉제 · 228 평화공원·국립대만박물관 중 골라서.' },
+        { time: '17:13', title: '일몰', desc: '12/28 타이베이 일몰 17:13. 야외 스팟이라면 해 질 녘에 맞춰 자리 잡기.' },
+        { time: '18:00', title: '저녁 — 시먼딩 야시장 · 거리 음식', desc: '메뉴 1개 평균 NT$60~80 (2,400~3,200원) · 배부른 한 끼 1인 NT$250~400 (1만~1.6만원) · 현금 필수',
+          links: [{ label: '계산기에서 환전하기 →', tab: 'calc' }] },
+        { time: '19:30', title: '호텔 체크인 & 휴식', desc: '무료 Wi-Fi · 생수 제공. 칫솔·치약·면도기 등 일회용 어메니티는 없어요.' }
+      ],
+      spotsTitle: '시먼딩 ↔ 타이베이 시내',
+      spots: [
+        { name: '시먼홍러우', zh: '西門紅樓', desc: '시먼딩 한복판 붉은 벽돌 홍러우와 광장. 숙소에서 도보권.', q: '西門紅樓 台北' },
+        { name: '보피랴오 역사거리', zh: '剝皮寮歷史街區', desc: '옛 벽돌 골목 · 영화 세트 같은 거리.', q: '剝皮寮歷史街區' },
+        { name: '228 평화공원 · 국립대만박물관', zh: '二二八和平公園 · 國立臺灣博物館', desc: '공원 산책 + 고풍스러운 박물관 건물.', q: '二二八和平公園 台北' },
+        { name: '화산 1914 문화창의산업원구', zh: '華山1914文化創意產業園區', desc: '옛 공장을 고친 문화·카페·전시 공간.', q: '華山1914文化創意產業園區' },
+        { name: '디화제', zh: '迪化街', desc: '옛 상점가 · 건조 식재료 · 카페가 있는 거리.', q: '迪化街 台北' },
+        { name: '츠펑제', zh: '赤峰街', desc: '중산역 옆 감성 소품샵 · 카페 골목.', q: '赤峰街 台北' },
+        { name: '융캉제', zh: '永康街', desc: '먹거리 · 카페 · 누가크래커 골목.', q: '永康街 台北' }
+      ]
+    },
+    {
+      id: 'd2', pill: 'Day 2 · 12/29', eyebrow: 'Day 2 · 12.29 (화)', title: '지우펀 홍등', date: '12.29 (화)',
+      summary: '오전엔 시내 산책, 오후엔 965번 직행버스로 지우펀. 일몰 17:13, 막차 21:00 전에 돌아와요.',
+      bus: {
+        title: '965번 직행버스 — 시먼 → 지우펀',
+        sub: '捷運西門站 → 九份老街 · 좌석버스',
+        rows: [
+          ['타는 곳', '捷運西門站 정류장 (도보 약 7분)'],
+          ['내리는 곳', '九份老街 (15정거장)'],
+          ['소요', '버스 약 53분 · 도보 포함 약 60~90분'],
+          ['요금', '편도 NT$90 (약 3,650원) · 왕복 약 7,300원 · 이지카드·현금 동일'],
+          ['주의', '하차 시 태그 필수 · 좌석버스라 입석 불가'],
+          ['운행', '평일 첫차 06:00 / 막차 21:00 · 배차 15~30분']
+        ],
+        tip: '귀환 팁: 20시 전후로 정류장 이동 권장 (막차 21:00)'
+      },
+      items: [
+        { time: '09:00', title: '아침 & 시내 산책 — 츠펑제 · 융캉제', desc: '중산역 츠펑제 골목 → 융캉제 카페·소품샵. 아래 사진 스팟에 지도 링크가 있어요.',
+          links: [{ label: '츠펑제 ↗', url: mapQ('赤峰街 台北') }, { label: '융캉제 ↗', url: mapQ('永康街 台北') }] },
+        { time: '12:30', title: '점심 — 융캉제 or 시먼딩', desc: '출발 전에 965번 공식 시간표를 한 번 확인해 두세요.' },
+        { time: '14:30쯤', title: '시먼역 → 965번 직행버스 → 九份老街', transit: true, desc: '도보 포함 약 60~90분 · 편도 NT$90 (약 3,650원) · 이지카드·현금 동일',
+          steps: ['도보 약 7분 → 捷運西門站 정류장', '965번 탑승 · 15정거장 · 버스 약 53분', '九份老街 하차 · 하차 시 태그 필수'],
+          links: [{ label: '공식 시간표 ↗', url: TAIWRIP_965 }] },
+        { time: '16:00쯤', title: '九份老街 도착 — 골목 · 홍등 · 계단 포토 스팟', desc: '해 질 녘 계단 포토 스팟은 일몰 전에 미리 자리 잡기. 타로볼·땅콩아이스크림 같은 간식도.',
+          links: [{ label: '九份老街 지도 ↗', url: mapQ('九份老街') }] },
+        { time: '17:13', title: '일몰 & 홍등 야경', desc: '타이베이 일몰 17:13. 지우펀은 산지라 더 쌀쌀하고 바람·비 변수가 있어요. 겉옷과 우산 챙기기.' },
+        { time: '18:30', title: '지우펀에서 저녁', desc: '골목 식당 · 노점 저녁. 현금을 준비하세요.' },
+        { time: '19:30', title: '九份老街 정류장 → 965번으로 시먼 복귀', transit: true, desc: '막차 21:00 이전에! 20시 전후로 정류장으로 이동하는 걸 권해요. 하차 시 태그 필수.' },
+        { time: '21:00', title: '숙소 복귀 & 짐 정리', desc: '내일 아침 08:00 공항 출발이에요. 짐을 미리 싸 두면 편해요.' }
+      ],
+      spotsTitle: '지우펀 & 시내',
+      spots: [
+        { name: '九份老街', zh: '九份老街', desc: '홍등 골목 · 계단 포토 스팟 · 간식. 일몰 전에 도착하면 좋아요.', q: '九份老街' },
+        { name: '츠펑제', zh: '赤峰街', desc: '중산역 옆 감성 소품샵 · 카페 골목.', q: '赤峰街 台北' },
+        { name: '융캉제', zh: '永康街', desc: '먹거리 · 카페 · 누가크래커 골목.', q: '永康街 台北' }
+      ]
+    },
+    {
+      id: 'd3', pill: 'Day 3 · 12/30', eyebrow: 'Day 3 · 12.30 (수)', title: '귀국', date: '12.30 (수)',
+      summary: '08:00 시먼역 출발 → 08:30~09:00 타오위안 T1 도착 → 카운터 수속 → 11:30 RF512 → 15:00 청주.',
+      bus: null,
+      items: [
+        { time: '07:30', title: '체크아웃', desc: '칫솔·치약 등 일회용 어메니티는 없었으니 챙긴 것 다시 확인. 시먼역 6번 출구로 나가기.' },
+        { time: '08:00', title: '시먼역 → 타이베이역 → 공항철도 A1 → A12 타오위안 T1', transit: true, desc: '약 55~60분 · 약 NT$180 (약 7,300원)',
+          steps: ['시먼역 → 타이베이역 (반난선 1정거장)', 'A1 → A12 공항철도 약 35분', '타오위안 공항 T1 하차'] },
+        { time: '08:30', title: '타오위안 T1 도착 · 카운터 수속', desc: '08:30~09:00 사이 도착 권장. RF512는 해외 출발이라 온라인 체크인 불가 → 에어로케이 카운터에서 수속. 위탁 15kg + 기내 10kg · 보조배터리는 기내 가방에.' },
+        { time: '10:00', title: '면세점 & 탑승 대기', desc: '남은 동전 정리, 선물 마저 사기.' },
+        { time: '11:30', title: '에어로케이 RF512 타오위안 T1 출발', tag: '항공', flight: true, desc: '15:00 청주(CJJ) 도착 · 약 2시간 30분<br>PNR 손현수 BN36VA / 이다빈 V2APV4' }
+      ],
+      spots: []
+    }
+  ];
+
+  var activeDay = 'd1';
+  try{ var savedDay = localStorage.getItem('tw_day_v1'); if (savedDay && DAYS.some(function(d){ return d.id === savedDay; })) activeDay = savedDay; }catch(e){}
+
+  function renderDayPills(){
+    var wrap = $('#dayPills'); if(!wrap) return;
+    wrap.innerHTML = '';
+    var activeBtn = null;
+    DAYS.forEach(function(d){
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'day-pill' + (d.id === activeDay ? ' active' : '');
+      b.textContent = d.pill;
+      b.setAttribute('role', 'tab');
+      b.setAttribute('aria-selected', d.id === activeDay ? 'true' : 'false');
+      b.addEventListener('click', function(){
+        activeDay = d.id;
+        try{ localStorage.setItem('tw_day_v1', d.id); }catch(e){}
+        renderDayPills(); renderDay();
+      });
+      wrap.appendChild(b);
+      if (d.id === activeDay) activeBtn = b;
+    });
+    if (activeBtn && wrap.scrollWidth > wrap.clientWidth + 2) {
+      var r = activeBtn.getBoundingClientRect(), wr = wrap.getBoundingClientRect();
+      wrap.scrollLeft += (r.left - wr.left) - (wrap.clientWidth - r.width) / 2;
+    }
+  }
+
+  function itemHtml(it){
+    var steps = '';
+    if (it.steps && it.steps.length) {
+      steps = '<div class="tl-steps">' + it.steps.map(function(s, i){
+        return (i ? '<span class="step-arr" aria-hidden="true">→</span>' : '') + '<span class="step">' + esc(s) + '</span>';
+      }).join('') + '</div>';
+    }
+    var links = '';
+    if (it.links && it.links.length) {
+      links = '<div class="tl-links">' + it.links.map(function(l){
+        if (l.tab) return '<button type="button" class="maplink" data-goto="' + esc(l.tab) + '">' + esc(l.label) + '</button>';
+        return '<a class="maplink" target="_blank" rel="noopener" href="' + esc(l.url) + '">' + esc(l.label) + '</a>';
+      }).join('') + '</div>';
+    }
+    var warn = it.warn ? '<div class="tl-warn"><svg class="ic"><use href="#i-warn"/></svg><span>' + esc(it.warn) + '</span></div>' : '';
+    var tip = it.tip ? '<div class="tl-tip">💡 ' + esc(it.tip) + '</div>' : '';
+    return '<li class="tl-item' + (it.transit ? ' is-transit' : '') + (it.flight ? ' is-flight' : '') + '">' +
+      '<div class="tl-time">' + esc(it.time) + '</div>' +
+      '<div class="tl-body">' +
+        '<div class="tl-title">' + esc(it.title) + (it.tag ? '<span class="tl-tag">' + esc(it.tag) + '</span>' : '') + '</div>' +
+        (it.desc ? '<div class="tl-desc">' + it.desc + '</div>' : '') +
+        steps + warn + tip + links +
+      '</div>' +
+    '</li>';
+  }
+
+  function busCardHtml(b){
+    return '<article class="bus-card">' +
+      '<div class="bus-head"><span class="bus-badge"><svg class="ic"><use href="#i-bus"/></svg>965</span>' +
+        '<div><div class="bus-title">' + esc(b.title) + '</div><div class="bus-sub">' + esc(b.sub) + '</div></div></div>' +
+      '<dl class="bus-rows">' + b.rows.map(function(r){
+        return '<div class="bus-row"><dt>' + esc(r[0]) + '</dt><dd>' + esc(r[1]) + '</dd></div>';
+      }).join('') + '</dl>' +
+      '<div class="bus-tip">💡 ' + esc(b.tip) + '</div>' +
+      '<div class="link-row"><a class="btn-link" target="_blank" rel="noopener" href="' + esc(TAIWRIP_965) + '">공식 시간표 보기 <svg class="ic"><use href="#i-ext"/></svg></a></div>' +
+    '</article>';
+  }
+
+  function spotsHtml(list, title){
+    if (!list || !list.length) return '';
+    return '<details class="spots">' +
+      '<summary><span class="spots-sum-main">📸 사진 스팟 아이디어</span><span class="spots-sum-sub">' + esc(title || '') + ' · ' + list.length + '곳</span></summary>' +
+      '<div class="spot-grid">' + list.map(function(s){
+        return '<div class="spot">' +
+          '<div class="spot-name">' + esc(s.name) + '</div>' +
+          '<div class="spot-zh">' + esc(s.zh) + '</div>' +
+          '<div class="spot-desc">' + esc(s.desc) + '</div>' +
+          '<a class="maplink" target="_blank" rel="noopener" href="' + esc(mapQ(s.q)) + '">지도 보기 <svg class="ic"><use href="#i-ext"/></svg></a>' +
+        '</div>';
+      }).join('') + '</div>' +
+    '</details>';
+  }
+
+  function renderDay(){
+    var view = $('#dayView'); if(!view) return;
+    var d = null;
+    DAYS.forEach(function(x){ if (x.id === activeDay) d = x; });
+    if (!d) d = DAYS[1];
+    view.innerHTML =
+      '<div class="day-head">' +
+        '<div class="eyebrow">' + esc(d.eyebrow) + '</div>' +
+        '<h2 class="day-title">' + esc(d.title) + '</h2>' +
+        '<p class="day-sum">' + esc(d.summary) + '</p>' +
+      '</div>' +
+      (d.bus ? busCardHtml(d.bus) : '') +
+      '<ol class="timeline">' + d.items.map(itemHtml).join('') + '</ol>' +
+      spotsHtml(d.spots, d.spotsTitle);
+  }
+
+  /* ---------------- Calculator ---------------- */
+  var RATE_KEY = 'tw_rate_v1', EXP_KEY = 'tw_exp_v1', SPLIT_KEY = 'tw_split_v1';
+  var rate = store.get(RATE_KEY, 40.6);
+  if (typeof rate !== 'number' || !isFinite(rate) || rate <= 0) rate = 40.6;
+
+  var PRICE_ROWS = [
+    { label: '메뉴 1개 평균', note: '야시장 · 노점 간식', ntd: [60, 80] },
+    { label: '배부른 한 끼 (1인)', note: '식당 · 야시장 저녁', ntd: [250, 400] },
+    { label: '965번 버스 편도', note: '시먼 ↔ 지우펀', ntd: [90, 90] },
+    { label: '965번 버스 왕복', note: '지우펀 다녀오기', ntd: [180, 180] },
+    { label: '공항철도 + MRT', note: '타오위안 공항 → 시먼역', ntd: [180, 180] }
+  ];
+
+  function ntdLabel(arr){ return arr[0] === arr[1] ? 'NT$' + arr[0] : 'NT$' + arr[0] + '~' + arr[1]; }
+  function krwLabel(arr){
+    var a = Math.round(arr[0] * rate), b = Math.round(arr[1] * rate);
+    return arr[0] === arr[1] ? fmt(a) + '원' : fmt(a) + '~' + fmt(b) + '원';
+  }
+  function updatePriceTable(){
+    var tb = $('#priceBody'); if(!tb) return;
+    tb.innerHTML = PRICE_ROWS.map(function(r){
+      return '<tr>' +
+        '<td><div class="pt-label">' + esc(r.label) + '</div><div class="pt-note">' + esc(r.note) + '</div></td>' +
+        '<td class="pt-amt"><div class="pt-ntd">' + ntdLabel(r.ntd) + '</div><div class="pt-krw">' + krwLabel(r.ntd) + '</div></td>' +
+      '</tr>';
+    }).join('');
+  }
+
+  var ntdIn = $('#ntdInput'), krwIn = $('#krwInput'), rateIn = $('#rateInput');
+  function syncKrwFromNtd(){
+    var v = parseFloat(ntdIn.value);
+    krwIn.value = (isFinite(v) && v !== 0) ? Math.round(v * rate) : '';
+    updatePriceTable(); updateExpenseTotals();
+  }
+  function syncNtdFromKrw(){
+    var v = parseFloat(krwIn.value);
+    ntdIn.value = (isFinite(v) && v !== 0) ? (Math.round((v / rate) * 10) / 10) : '';
+    updatePriceTable(); updateExpenseTotals();
+  }
+  function initCalc(){
+    if (!ntdIn) return;
+    rateIn.value = rate;
+    ntdIn.addEventListener('input', syncKrwFromNtd);
+    krwIn.addEventListener('input', syncNtdFromKrw);
+    rateIn.addEventListener('input', function(){
+      var r = parseFloat(rateIn.value);
+      if (isFinite(r) && r > 0) {
+        rate = r;
+        store.set(RATE_KEY, r);
+        syncKrwFromNtd();
+      }
+    });
+    $$('#ntdChips .chip').forEach(function(c){
+      c.addEventListener('click', function(){
+        ntdIn.value = c.getAttribute('data-ntd');
+        $$('#ntdChips .chip').forEach(function(x){ x.classList.toggle('active', x === c); });
+        syncKrwFromNtd();
+      });
+    });
+    syncKrwFromNtd();
+  }
+
+  /* ---------------- Expenses ---------------- */
+  var CAT_CLASS = { '식비': 'cat-food', '교통': 'cat-transit', '쇼핑': 'cat-shop', '관광': 'cat-fun', '기타': 'cat-etc' };
+  var expenses = store.get(EXP_KEY, []);
+  if (!Array.isArray(expenses)) expenses = [];
+
+  function renderExpenses(){
+    var list = $('#expList'); if(!list) return;
+    if (!expenses.length) {
+      list.innerHTML = '<li class="exp-empty">아직 기록한 지출이 없어요. 야시장 간식부터 하나씩 남겨 보세요.</li>';
+    } else {
+      list.innerHTML = expenses.map(function(e){
+        return '<li class="exp-item">' +
+          '<span class="exp-tag ' + (CAT_CLASS[e.cat] || 'cat-etc') + '">' + esc(e.cat) + '</span>' +
+          '<span class="exp-name">' + esc(e.name) + '</span>' +
+          '<span class="exp-amt"><b>NT$' + fmtNtd(e.ntd) + '</b><small>' + fmt(e.ntd * rate) + '원</small></span>' +
+          '<button type="button" class="exp-del" data-del="' + esc(e.id) + '" aria-label="' + esc(e.name) + ' 삭제"><svg class="ic"><use href="#i-trash"/></svg></button>' +
+        '</li>';
+      }).join('');
+    }
+    $('#expCount').textContent = expenses.length + '건';
+    updateExpenseTotals();
+  }
+
+  function updateExpenseTotals(){
+    if (!$('#expTotalNtd')) return;
+    var totalNtd = expenses.reduce(function(s, e){ return s + (Number(e.ntd) || 0); }, 0);
+    var totalKrw = Math.round(totalNtd * rate);
+    $('#expTotalNtd').textContent = 'NT$' + fmtNtd(totalNtd);
+    $('#expTotalKrw').textContent = fmt(totalKrw) + '원';
+    var splitOn = $('#splitToggle').checked;
+    var split = $('#expSplit');
+    split.hidden = !splitOn;
+    if (splitOn) {
+      $('#splitNtd').textContent = 'NT$' + fmtNtd(totalNtd / 2);
+      $('#splitKrw').textContent = fmt(totalKrw / 2) + '원';
+    }
+    $$('#expList .exp-item').forEach(function(li, i){
+      var e = expenses[i]; if (!e) return;
+      var b = li.querySelector('.exp-amt b'), sm = li.querySelector('.exp-amt small');
+      if (b) b.textContent = 'NT$' + fmtNtd(e.ntd);
+      if (sm) sm.textContent = fmt(e.ntd * rate) + '원';
+    });
+  }
+
+  function initExpenses(){
+    var form = $('#expForm'); if(!form) return;
+    var splitSaved = store.get(SPLIT_KEY, false);
+    $('#splitToggle').checked = !!splitSaved;
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      var name = $('#expName').value.trim();
+      var ntd = parseFloat($('#expNtd').value);
+      if (!name) { showToast('항목 이름을 적어 주세요'); $('#expName').focus(); return; }
+      if (!isFinite(ntd) || ntd <= 0) { showToast('NT$ 금액을 적어 주세요'); $('#expNtd').focus(); return; }
+      expenses.push({
+        id: Date.now().toString(36) + Math.random().toString(36).slice(2, 6),
+        name: name, ntd: Math.round(ntd * 100) / 100, cat: $('#expCat').value
+      });
+      store.set(EXP_KEY, expenses);
+      $('#expName').value = ''; $('#expNtd').value = '';
+      renderExpenses();
+      showToast('지출을 추가했어요');
+    });
+    $('#expList').addEventListener('click', function(e){
+      var b = e.target.closest ? e.target.closest('[data-del]') : null; if (!b) return;
+      var id = b.getAttribute('data-del');
+      for (var i = 0; i < expenses.length; i++) {
+        if (expenses[i].id === id) { expenses.splice(i, 1); break; }
+      }
+      store.set(EXP_KEY, expenses);
+      renderExpenses();
+      showToast('삭제했어요');
+    });
+    $('#splitToggle').addEventListener('change', function(e){
+      store.set(SPLIT_KEY, e.target.checked);
+      updateExpenseTotals();
+    });
+    renderExpenses();
+  }
+
+  /* ---------------- Phrases ---------------- */
+  var PHRASE_GROUPS = [
+    { id: 'hotel', title: '호텔·짐', ico: '🏨', pill: 'pill-terra', items: [
+      { zh: '請問現在可以寄放行李嗎？', ko: '지금 짐을 맡길 수 있나요?', pron: '칭원 시엔짜이 커이 지팡 싱리 마?', en: 'Can I leave my luggage here now?' },
+      { zh: '我要辦理入住 / 退房', ko: '체크인 / 체크아웃 할게요', pron: '워 야오 반리 루주 / 투이팡', en: 'Check-in / check-out, please.' },
+      { zh: '我有預約，這是我的護照', ko: '예약했어요, 여기 여권입니다', pron: '워 여우 위위에, 저 스 워더 후자오', en: 'I have a booking. Here is my passport.' },
+      { zh: '我們訂了兩間房', ko: '방 두 개를 예약했어요', pron: '워먼 딩러 량 젠 팡', en: 'We booked two rooms.' },
+      { zh: '請問幾點可以入住？', ko: '몇 시에 체크인할 수 있나요?', pron: '칭원 지디엔 커이 루주?', en: 'What time can I check in?' },
+      { zh: '請問有吹風機嗎？', ko: '드라이어 있나요?', pron: '칭원 여우 촤이펑지 마?', en: 'Do you have a hair dryer?' },
+      { zh: '請問有牙刷和牙膏嗎？', ko: '칫솔·치약 있나요?', pron: '칭원 여우 야솨 한 야가오 마?', en: 'Do you have a toothbrush and toothpaste?' },
+      { zh: '可以幫我保管行李到下午嗎？', ko: '오후까지 짐을 맡아 주실 수 있나요?', pron: '커이 방워 바오관 싱리 다오 시아우 마?', en: 'Could you keep my luggage until the afternoon?' },
+      { zh: '明日大飯店\n台北市萬華區成都路23號', ko: '숙소 주소 (택시·길 물을 때 보여주기)', pron: '밍르 따판뎬 · 타이베이 스 완화 취 청두루 얼스싼하오', en: 'Tomorrow Hotel · No. 23, Chengdu Rd, Wanhua District, Taipei' }
+    ]},
+    { id: 'transit', title: '교통·965', ico: '🚌', pill: 'pill-jade', items: [
+      { zh: '請問這班車有到九份老街嗎？', ko: '이 버스 지우펀 옛거리까지 가나요?', pron: '칭원 저반처 여우 다오 지우펀 라오지에 마?', en: 'Does this bus go to Jiufen Old Street?' },
+      { zh: '到九份老街要幾站？', ko: '지우펀 옛거리까지 몇 정거장이에요?', pron: '다오 지우펀 라오지에 야오 지 잔?', en: 'How many stops to Jiufen Old Street?' },
+      { zh: '我要買一張悠遊卡', ko: '이지카드 한 장 살게요', pron: '워 야오 마이 이장 여우여우카', en: "I'd like to buy one EasyCard." },
+      { zh: '請幫我加值兩百元', ko: '200위안 충전해 주세요', pron: '칭방워 지아즈 량바이 위엔', en: 'Please top up NT$200.' },
+      { zh: '請問要在哪裡下車？', ko: '어디에서 내려야 하나요?', pron: '칭원 야오 짜이 나리 시아처?', en: 'Where should I get off?' },
+      { zh: '我要下車，謝謝', ko: '내릴게요, 감사합니다', pron: '워 야오 시아처, 셰셰', en: "I'm getting off, thank you." },
+      { zh: '請問捷運站在哪裡？', ko: '지하철역이 어디인가요?', pron: '칭원 지에윈짠 짜이 나리?', en: 'Where is the MRT station?' },
+      { zh: '請問怎麼去這裡？', ko: '여기 어떻게 가나요? (지도 보여주며)', pron: '칭원 전머 취 저리?', en: 'How do I get to this place?' },
+      { zh: '請問這班是直達車嗎？', ko: '이 열차 직행인가요?', pron: '칭원 저반 스 즈따처 마?', en: 'Is this the express train?' },
+      { zh: '九份老街', ko: '지우펀 옛거리 (965번 하차 정류장)', pron: '지우펀 라오지에', en: 'Jiufen Old Street' },
+      { zh: '桃園機場 第一航廈', ko: '타오위안 공항 제1터미널', pron: '타오위안 지창 디이항샤', en: 'Taoyuan Airport Terminal 1' },
+      { zh: '西門町', ko: '시먼딩', pron: '시먼딩', en: 'Ximending' }
+    ]},
+    { id: 'food', title: '식당·주문', ico: '🍜', pill: 'pill-gold', items: [
+      { zh: '你好，我要一個這個', ko: '안녕하세요, 이거 하나 주세요', pron: '니하오, 워 야오 이거 저거', en: "Hello, I'd like one of this." },
+      { zh: '請問有菜單嗎？', ko: '메뉴판 있나요?', pron: '칭원 여우 차이단 마?', en: 'Do you have a menu?' },
+      { zh: '我要內用 / 外帶', ko: '먹고 갈게요 / 포장할게요', pron: '워 야오 녜이융 / 와이따이', en: 'Dine in / take out, please.' },
+      { zh: '不要香菜，謝謝', ko: '고수 빼주세요, 감사합니다', pron: '부야오 샹차이, 셰셰', en: 'No cilantro, please.' },
+      { zh: '不要太辣', ko: '안 맵게 해주세요', pron: '부야오 타이 라', en: 'Not too spicy, please.' },
+      { zh: '一杯珍珠奶茶，半糖少冰', ko: '버블티 한 잔, 당도 50%·얼음 적게', pron: '이 베이 전주 나이차, 반탕 샤오빙', en: 'One bubble milk tea, half sugar, less ice.' },
+      { zh: '請問可以刷卡嗎？', ko: '카드 결제 되나요?', pron: '칭원 커이 이 슈아카 마?', en: 'Can I pay by card?' },
+      { zh: '買單 / 結帳，謝謝', ko: '계산할게요', pron: '마이단 / 지에장, 셰셰', en: 'Check, please.' },
+      { zh: '很好吃，謝謝', ko: '정말 맛있어요, 감사합니다', pron: '헌 하오 츠, 셰셰', en: "It's delicious, thank you." }
+    ]},
+    { id: 'shop', title: '쇼핑·긴급', ico: '🛍️', pill: 'pill-ink', items: [
+      { zh: '這個多少錢？', ko: '이거 얼마예요?', pron: '저거 두어샤오 치엔?', en: 'How much is this?' },
+      { zh: '我要這個，謝謝', ko: '이거 주세요, 감사합니다', pron: '워 야오 저거, 셰셰', en: "I'll take this one, thank you." },
+      { zh: '可以便宜一點嗎？', ko: '조금 깎아 주실 수 있나요?', pron: '커이 이 피엔이 이디엔 마?', en: 'Could you make it a little cheaper?' },
+      { zh: '請問洗手間在哪裡？', ko: '화장실이 어디인가요?', pron: '칭원 시서우찌엔 짜이 나리?', en: 'Where is the restroom?' },
+      { zh: '請問可以退稅嗎？', ko: '택스 리펀드 되나요?', pron: '칭원 커이 이 투이수이 마?', en: 'Can I get a tax refund?' },
+      { zh: '不好意思，請幫幫我', ko: '실례합니다, 좀 도와주세요', pron: '부하오이스, 칭방방워', en: 'Excuse me, please help me.' },
+      { zh: '拜託幫我叫警察', ko: '경찰 불러 주세요', pron: '바이퉈 칭방워 지아오 징차', en: 'Please call the police.' },
+      { zh: '拜託幫我叫救護車', ko: '구급차 불러 주세요', pron: '바이퉈 칭방워 지아오 지우후처', en: 'Please call an ambulance.' },
+      { zh: '我的東西不見了', ko: '제 물건을 잃어버렸어요', pron: '워더 둥시 부찌엔 러', en: "I've lost my belongings." },
+      { zh: '我對這個過敏', ko: '이것에 알레르기가 있어요', pron: '워 두이 저거 궈민', en: "I'm allergic to this." },
+      { zh: '請給我發票', ko: '영수증 주세요', pron: '칭 게이워 파이피아오', en: 'Please give me the receipt.' }
+    ]}
+  ];
+  var PHRASE_BY = {};
+  PHRASE_GROUPS.forEach(function(g){
+    g.items.forEach(function(it, i){ PHRASE_BY[g.id + ':' + i] = it; });
+  });
+
+  function renderPhrases(){
+    var wrap = $('#phraseGroups'); if(!wrap) return;
+    wrap.innerHTML = PHRASE_GROUPS.map(function(g){
+      return '<article class="card">' +
+        '<div class="card-top"><span class="pill ' + g.pill + '">' + g.ico + ' ' + esc(g.title) + '</span><span class="card-meta">' + g.items.length + '개 · 탭하면 크게</span></div>' +
+        '<div class="phrase-list">' + g.items.map(function(it, i){
+          return '<button type="button" class="phrase-card" data-g="' + g.id + '" data-i="' + i + '">' +
+            '<div class="p-zh">' + esc(it.zh).replace(/\n/g, '<br>') + '</div>' +
+            '<div class="p-ko">' + esc(it.ko) + '</div>' +
+            '<div class="p-pron">' + esc(it.pron) + '</div>' +
+            '<div class="p-en">' + esc(it.en) + '</div>' +
+          '</button>';
+        }).join('') + '</div>' +
+      '</article>';
+    }).join('');
+  }
+
+  var lastFocused = null;
+  function openPhrase(ph){
+    lastFocused = document.activeElement;
+    var zh = $('#pmZh');
+    zh.textContent = ph.zh;
+    var lines = ph.zh.split('\n');
+    var maxLen = 0;
+    lines.forEach(function(l){ var n = l.replace(/\s/g, '').length; if (n > maxLen) maxLen = n; });
+    var cls;
+    if (lines.length > 1) cls = maxLen <= 8 ? 'size-2' : 'size-3';
+    else if (maxLen <= 6) cls = 'size-1';
+    else if (maxLen <= 12) cls = 'size-2';
+    else if (maxLen <= 18) cls = 'size-3';
+    else cls = 'size-4';
+    zh.className = 'pm-zh ' + cls;
+    zh.style.whiteSpace = 'pre-line';
+    $('#pmPron').textContent = ph.pron;
+    $('#pmKo').textContent = ph.ko;
+    $('#pmEn').textContent = ph.en;
+    var m = $('#phraseModal');
+    m.hidden = false;
+    m.classList.add('open');
+    document.body.classList.add('modal-open');
+    $('#pmClose').focus();
+  }
+  function closePhrase(){
+    var m = $('#phraseModal');
+    m.classList.remove('open'); m.hidden = true;
+    document.body.classList.remove('modal-open');
+    if (lastFocused && lastFocused.focus) { try{ lastFocused.focus(); }catch(e){} }
+  }
+  function initPhrases(){
+    var wrap = $('#phraseGroups'); if(!wrap) return;
+    wrap.addEventListener('click', function(e){
+      var b = e.target.closest ? e.target.closest('.phrase-card') : null; if (!b) return;
+      var ph = PHRASE_BY[b.getAttribute('data-g') + ':' + b.getAttribute('data-i')];
+      if (ph) openPhrase(ph);
+    });
+    $('#pmClose').addEventListener('click', closePhrase);
+    document.addEventListener('keydown', function(e){
+      if (e.key === 'Escape' && !$('#phraseModal').hidden) closePhrase();
+    });
+  }
+
+  /* ---------------- Checklist ---------------- */
+  var CHECK_KEY = 'tw_check_v1';
+  var CHECK_GROUPS = [
+    { id: 'docs', title: '서류·결제', ico: '🛂', items: [
+      { id: 'passport', text: '여권', sub: '유효기간 6개월 이상 남았는지 확인' },
+      { id: 'twac', text: 'TWAC 온라인 입국신고서', sub: '12/21(출국 7일 전)부터 무료 작성' },
+      { id: 'resv', text: '항공권 · 호텔 예약 확인', sub: '오프라인에서도 볼 수 있게 캡처해 두기' },
+      { id: 'checkin', text: 'RF511 온라인 체크인', sub: '12/27 08:45 오픈 · 출발 24h~3h 전' },
+      { id: 'card', text: '카카오뱅크 트래블 체크카드 실물', sub: '애플페이 미지원 · Visa 실물 카드 필수' },
+      { id: 'cash', text: '소액 현금 10~15만 원 상당', sub: '야시장 · 노점 · 이지카드 충전용' },
+      { id: 'esim', text: '대만 eSIM', sub: '구매 완료 · 설치 방법 미리 확인' },
+      { id: 'insurance', text: '여행자 보험', sub: '구매 완료 · 증권 캡처' }
+    ]},
+    { id: 'tech', title: '전자기기', ico: '🔌', items: [
+      { id: 'powerbank', text: '보조배터리', sub: '기내 반입 전용 (위탁 불가)' },
+      { id: 'plug', text: '110V 11자형 돼지코 · 멀티탭' },
+      { id: 'cable', text: '충전기 · 케이블' },
+      { id: 'earphone', text: '이어폰' }
+    ]},
+    { id: 'wash', title: '세면·위생', ico: '🧼', items: [
+      { id: 'tooth', text: '칫솔 · 치약', sub: '호텔 일회용 어메니티 미제공' },
+      { id: 'razor', text: '면도기 (필요 시)' },
+      { id: 'skincare', text: '세안제 · 스킨케어 소분' },
+      { id: 'meds', text: '상비약', sub: '감기약 · 진통제 · 소화제 · 밴드' },
+      { id: 'tissue', text: '물티슈 · 손소독제 · 휴지 소포장' }
+    ]},
+    { id: 'clothes', title: '옷·날씨', ico: '🧥', items: [
+      { id: 'jacket', text: '얇은 겉옷 · 바람막이', sub: '9~19°C · 일교차 10°C' },
+      { id: 'warm', text: '지우펀용 더 따뜻한 겉옷', sub: '산지 바람 · 추위 대비' },
+      { id: 'umbrella', text: '작은 우산', sub: '강수 24% · 지우펀 비 변수' },
+      { id: 'shoes', text: '편한 운동화' },
+      { id: 'socks', text: '여분 양말 · 속옷' }
+    ]}
+  ];
+  var checked = store.get(CHECK_KEY, {});
+  if (!checked || typeof checked !== 'object') checked = {};
+  Object.keys(checked).forEach(function(k){ if (checked[k] !== 1 && checked[k] !== true) delete checked[k]; });
+
+  function chkItemHtml(it){
+    var on = !!checked[it.id];
+    return '<button type="button" class="chk-item' + (on ? ' done' : '') + '" data-chk="' + esc(it.id) + '" aria-pressed="' + (on ? 'true' : 'false') + '">' +
+      '<span class="chk-box" aria-hidden="true">' + (on ? '<svg class="ic"><use href="#i-tick"/></svg>' : '') + '</span>' +
+      '<span class="chk-text"><span class="chk-title">' + esc(it.text) + '</span>' + (it.sub ? '<span class="chk-sub">' + esc(it.sub) + '</span>' : '') + '</span>' +
+    '</button>';
+  }
+
+  function renderChecklist(){
+    var wrap = $('#chkGroups'); if(!wrap) return;
+    var total = 0, done = 0, allItems = [];
+    CHECK_GROUPS.forEach(function(g){
+      g.items.forEach(function(it){
+        allItems.push({ id: it.id, text: it.text, sub: it.sub });
+        total++;
+        if (checked[it.id]) done++;
+      });
+    });
+    var html = CHECK_GROUPS.map(function(g){
+      var doneInGroup = 0;
+      g.items.forEach(function(it){ if (checked[it.id]) doneInGroup++; });
+      return '<article class="card chk-card">' +
+        '<div class="card-top"><span class="pill pill-ink">' + g.ico + ' ' + esc(g.title) + '</span><span class="card-meta">' + doneInGroup + ' / ' + g.items.length + '</span></div>' +
+        '<div class="chk-list">' + g.items.map(chkItemHtml).join('') + '</div>' +
+      '</article>';
+    }).join('');
+
+    var doneItems = allItems.filter(function(it){ return checked[it.id]; });
+    if (doneItems.length) {
+      html += '<article class="card chk-card chk-done-card">' +
+        '<div class="card-top"><span class="pill pill-jade">✓ 완료된 항목</span><span class="card-meta">' + doneItems.length + '개 · 눌러서 되돌리기</span></div>' +
+        '<div class="chk-list">' + doneItems.map(chkItemHtml).join('') + '</div>' +
+      '</article>';
+    }
+    wrap.innerHTML = html;
+
+    var pct = total ? Math.round(done / total * 100) : 0;
+    $('#chkCount').textContent = done + ' / ' + total + ' 완료';
+    $('#chkFill').style.width = pct + '%';
+    var bar = $('#chkBar'); if (bar) bar.setAttribute('aria-valuenow', String(pct));
+    $('#chkSub').textContent = (total && done === total) ? '모든 준비 완료! 즐거운 여행 되세요 ✈️' : '체크한 내용은 이 기기에 자동 저장돼요';
+  }
+
+  var resetArmed = false, resetTimer = null;
+  function initChecklist(){
+    var wrap = $('#chkGroups'); if(!wrap) return;
+    wrap.addEventListener('click', function(e){
+      var b = e.target.closest ? e.target.closest('[data-chk]') : null; if (!b) return;
+      var id = b.getAttribute('data-chk');
+      if (checked[id]) delete checked[id]; else checked[id] = 1;
+      store.set(CHECK_KEY, checked);
+      renderChecklist();
+    });
+    var btn = $('#chkReset');
+    btn.addEventListener('click', function(){
+      if (!resetArmed) {
+        resetArmed = true;
+        btn.classList.add('armed');
+        btn.textContent = '한 번 더 누르면 초기화돼요';
+        clearTimeout(resetTimer);
+        resetTimer = setTimeout(function(){
+          resetArmed = false; btn.classList.remove('armed'); btn.textContent = '체크 초기화';
+        }, 3000);
+        return;
+      }
+      clearTimeout(resetTimer);
+      resetArmed = false; btn.classList.remove('armed'); btn.textContent = '체크 초기화';
+      checked = {};
+      store.set(CHECK_KEY, checked);
+      renderChecklist();
+      showToast('체크리스트를 초기화했어요');
+    });
+  }
+
+  /* ---------------- Init ---------------- */
+  initCountdown();
+  renderDayPills();
+  renderDay();
+  initCalc();
+  initExpenses();
+  renderPhrases();
+  initPhrases();
+  renderChecklist();
+  initChecklist();
+
+  var savedTab = 'home';
+  try{ var st = sessionStorage.getItem(TAB_KEY); if (st && TAB_IDS.indexOf(st) >= 0) savedTab = st; }catch(e){}
+  activateTab(savedTab, { noScroll: true });
+})();
+</script>
+</body>
+</html>
