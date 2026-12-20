@@ -656,20 +656,6 @@
       </div>
     </article>
 
-    <!-- Pre-trip stay -->
-    <article class="card">
-      <div class="card-top"><span class="pill pill-ink">12/27 전날 숙소</span><span class="pill pill-gold">예약 확인 필요</span></div>
-      <h3 class="hotel-name">청주 NU 이틀 HOTEL <span>약 34,000원</span></h3>
-      <p class="note-line">예약 완료 여부는 <b>아직 확인되지 않았어요.</b> 여기어때 링크만 받아 둔 상태예요.</p>
-      <div class="kv">
-        <div class="kv-row"><span class="kv-k">오송역 → 숙소</span><span class="kv-v">14.1km · 택시 약 28분 (14,500~16,000원) / 509번 버스 약 40분 (2,050원)</span></div>
-        <div class="kv-row"><span class="kv-k">숙소 → 공항</span><span class="kv-v">12.7km · 택시 약 31분 (13,500~15,000원) · <b class="hl">12/28 06:10 출발</b></span></div>
-      </div>
-      <div class="link-row">
-        <a class="btn-link" target="_blank" rel="noopener" href="https://www.yeogi.com/domestic-accommodations/66723?checkIn=2026-12-27&amp;checkOut=2026-12-28">여기어때 숙소 페이지 <svg class="ic"><use href="#i-ext"/></svg></a>
-      </div>
-    </article>
-
     <div class="sec-head"><h2>날씨 &amp; 준비</h2><span class="sec-sub">12/28 도착일 기준</span></div>
 
     <!-- Weather -->
@@ -964,7 +950,7 @@
     if (today < dayUtc(12, 21)) msg = '12/21(월) — TWAC 온라인 입국신고서 작성 오픈 (출국 7일 전)';
     else if (today < dayUtc(12, 25)) msg = 'TWAC 작성하기 · 12/25 전 호텔 무료 취소 기한 확인';
     else if (today < dayUtc(12, 27)) msg = '12/27(일) 08:45 — RF511 온라인 체크인 오픈';
-    else if (today < dayUtc(12, 28)) msg = '내일 06:10 숙소 출발 · 08:45 청주공항 출발 (RF511)';
+    else if (today < dayUtc(12, 28)) msg = '내일 08:45 청주공항 출발 (RF511) · 온라인 체크인 확인';
     else if (today === dayUtc(12, 28)) msg = '오늘 08:45 청주 출발 → 10:30 타오위안 T1 → 공항철도 A12 → A1 → 시먼역';
     else if (today === dayUtc(12, 29)) msg = '오늘은 지우펀 — 965번 직행버스 · 막차 21:00 전에 복귀';
     else if (today === dayUtc(12, 30)) msg = '오늘 11:30 타오위안 T1 출발 (RF512) · 08:30~09:00 공항 도착';
@@ -1010,25 +996,10 @@
 
   var DAYS = [
     {
-      id: 'd0', pill: '12/27 전날', eyebrow: 'Day 0 · 12.27 (일)', title: '청주공항 전날', date: '12.27 (일)',
-      summary: '오송역에서 청주 숙소로 → 다음 날 06:10 숙소 출발. 호텔 예약 완료 여부는 아직 확인 전이에요.',
-      bus: null,
-      items: [
-        { time: '08:45', title: 'RF511 온라인 체크인 오픈', tag: '항공', desc: '출발 24시간 전 ~ 3시간 전 사이에 온라인 체크인을 할 수 있어요. (12/28 08:45 출발 기준)' },
-        { time: '오후', title: '오송역 → 청주 NU 이틀 HOTEL', desc: '약 34,000원 · <b>예약 완료 여부 미확인</b>',
-          steps: ['오송역 → 숙소 14.1km', '택시 약 28분 · 14,500~16,000원', '또는 509번 버스 약 40분 · 2,050원'],
-          warn: '여기어때 링크만 받아 둔 상태라 예약이 됐는지 아직 확인되지 않았어요. 출발 전에 예약 내역을 꼭 확인하세요.',
-          links: [{ label: '숙소 페이지 (여기어때) ↗', url: 'https://www.yeogi.com/domestic-accommodations/66723?checkIn=2026-12-27&checkOut=2026-12-28' }] },
-        { time: '저녁', title: '짐 최종 점검 & 일찍 자기', desc: '여권 · 트래블 체크카드 실물 · 현금 · 보조배터리(기내 가방)를 먼저 챙겨 두세요. 내일 06:10 출발이에요.' }
-      ],
-      spots: []
-    },
-    {
       id: 'd1', pill: 'Day 1 · 12/28', eyebrow: 'Day 1 · 12.28 (월)', title: '도착 & 시먼딩', date: '12.28 (월)',
       summary: '청주 08:45 출발 → 타오위안 T1 10:30 도착 → 공항철도 + 반난선으로 시먼역 → 숙소에 짐 맡기고 시먼딩 산책.',
       bus: null,
       items: [
-        { time: '06:10', title: '숙소 출발 → 청주공항', desc: '청주 NU 이틀 HOTEL → 청주공항 12.7km', steps: ['숙소 06:10 출발', '택시 약 31분 · 13,500~15,000원', '청주공항 도착'], transit: true },
         { time: '08:45', title: '에어로케이 RF511 청주(CJJ) 출발', tag: '항공', flight: true, desc: '10:30 타오위안(TPE) T1 도착 · 약 2시간 45분<br>온라인 체크인: 출발 24h~3h 전 (12/27 08:45 오픈)<br>위탁 15kg + 기내 10kg · PNR 손현수 F2B93V / 이다빈 MQ2A2R' },
         { time: '10:30', title: '타오위안 공항 T1 도착', desc: '입국 수속 · 수하물 찾기 · 이지카드 구매/충전 · 소액 환전. 야시장·노점은 현금 필수!',
           arrival: [
@@ -1251,7 +1222,7 @@
     var view = $('#dayView'); if(!view) return;
     var d = null;
     DAYS.forEach(function(x){ if (x.id === activeDay) d = x; });
-    if (!d) d = DAYS[1];
+    if (!d) d = DAYS[0];
     view.innerHTML =
       '<div class="day-head">' +
         '<div class="eyebrow">' + esc(d.eyebrow) + '</div>' +
