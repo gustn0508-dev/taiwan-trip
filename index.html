@@ -494,6 +494,48 @@
   .btn-reset.small{min-height:38px;padding:0 12px;font-size:12px;border-radius:10px}
   .progress-note{margin-top:3px;font-size:11px;color:var(--muted);font-weight:650;line-height:1.45}
 
+  /* ---------- Home quick nav ---------- */
+  .quicknav{display:flex;gap:7px;overflow-x:auto;padding:2px 2px 4px;margin:0 -2px 2px;scrollbar-width:none;-webkit-overflow-scrolling:touch;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 24px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 24px),transparent)}
+  .quicknav::-webkit-scrollbar{display:none}
+  .qbtn{flex:0 0 auto;min-height:38px;padding:0 12px;border-radius:999px;border:1px solid var(--line);background:var(--paper);color:var(--ink-2);font-size:12px;font-weight:750;white-space:nowrap;cursor:pointer}
+  .qbtn:active{background:var(--paper-2)}
+  #secFlights,#secHotel,#secEasycard,#secReady,#secWeather{scroll-margin-top:66px}
+
+  /* ---------- Seats & safe notes ---------- */
+  .seat-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .seat-chip{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px;background:var(--paper-2);border:1px dashed rgba(31,37,41,.28);border-radius:12px;padding:9px 11px;min-height:46px}
+  .sc-k{font-size:11.5px;color:var(--muted);font-weight:700}
+  .sc-v{font-size:19px;font-weight:800;letter-spacing:.02em;font-variant-numeric:tabular-nums;line-height:1.2}
+  .sc-t{font-size:11px;font-weight:750;color:var(--terra-deep);margin-left:auto}
+  .seat-note{display:flex;gap:8px;align-items:flex-start;margin-top:9px;background:var(--terra-soft);border:1px solid rgba(194,73,47,.2);color:var(--ink-2);border-radius:12px;padding:9px 11px;font-size:12px;line-height:1.5}
+  .seat-note .ic{width:15px;height:15px;color:var(--terra-deep);margin-top:2px}
+  .safe-note{display:flex;gap:8px;align-items:flex-start;margin-top:12px;background:var(--paper-2);border:1px solid var(--line-2);border-radius:12px;padding:9px 11px;font-size:12px;color:var(--ink-2);line-height:1.5}
+  .safe-note .ic{width:15px;height:15px;color:var(--muted);margin-top:2px}
+  .tip-box{margin-top:10px;background:var(--jade-soft);border:1px solid rgba(18,119,106,.18);color:var(--ink-2);border-radius:12px;padding:9px 11px;font-size:12.5px;line-height:1.55}
+
+  /* ---------- Ready status ---------- */
+  .ready-list{list-style:none;margin:0;padding:0;display:grid}
+  .ready-list li{display:flex;gap:10px;align-items:flex-start;padding:9px 0;border-top:1px solid var(--line-2)}
+  .ready-list li:first-child{border-top:0;padding-top:2px}
+  .rd-ico{flex:0 0 auto;width:22px;text-align:center;font-size:15px;line-height:1.4}
+  .ready-list b{display:block;font-size:13.5px;font-weight:750;line-height:1.45}
+  .ready-list li > div > span{display:block;font-size:12px;color:var(--muted);line-height:1.5;margin-top:1px}
+  .ready-list li.is-done b::after{content:"완료";font-size:10.5px;font-weight:800;color:var(--jade-deep);background:var(--jade-soft);border-radius:999px;padding:2px 7px;margin-left:6px;vertical-align:1px;white-space:nowrap}
+
+  /* ---------- 3-day weather ---------- */
+  .wx-list{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+  .wxday{display:flex;align-items:center;gap:10px;border:1px solid var(--line-2);border-radius:14px;background:#FFFEFB;padding:10px 12px}
+  .wxday.now{border-color:rgba(18,119,106,.35);background:var(--jade-soft)}
+  .wd-date{flex:0 0 auto;font-weight:800;font-size:13px;font-variant-numeric:tabular-nums;line-height:1.25;width:64px}
+  .wd-date small{display:block;font-size:10.5px;color:var(--muted);font-weight:700;white-space:nowrap}
+  .wd-ico{font-size:22px;width:28px;text-align:center;line-height:1;flex:0 0 auto}
+  .wd-body{flex:1;min-width:0}
+  .wd-cond{font-size:13.5px;font-weight:750;line-height:1.4}
+  .wd-sub{font-size:11.5px;color:var(--muted);line-height:1.45;margin-top:1px}
+  .wd-temp{flex:0 0 auto;text-align:right;font-family:var(--serif);font-size:19px;font-weight:800;white-space:nowrap}
+  .wd-temp span{font-size:13px;color:var(--muted);font-weight:600}
+  .wx-tip{margin:10px 0 0;font-size:12.5px;color:var(--ink-2);line-height:1.55;background:var(--paper-2);border-radius:10px;padding:9px 11px}
+
   /* ---------- Desktop ---------- */
   @media (min-width:560px){
     .conv{grid-template-columns:1fr 34px 1fr;align-items:end}
@@ -576,12 +618,22 @@
       <div class="hero-next"><svg class="ic"><use href="#i-clock"/></svg><span id="heroNextText"></span></div>
       <div class="hero-facts">
         <span class="hfact">✈️ 에어로케이 RF511 · RF512</span>
+        <span class="hfact">💺 사전 좌석 16E · 16F</span>
         <span class="hfact">🏨 明日大飯店 · 시먼역 6번 출구 도보 2분</span>
+        <span class="hfact">🎫 이지카드 2장 (TWD 400 포함)</span>
         <span class="hfact">💱 1 TWD = 40.6원 기준</span>
       </div>
     </div>
 
-    <div class="sec-head"><h2>예약 정보</h2><span class="sec-sub">값을 누르면 복사돼요</span></div>
+    <nav class="quicknav" aria-label="홈 바로가기">
+      <button type="button" class="qbtn" data-jump="secFlights">✈️ 항공·좌석</button>
+      <button type="button" class="qbtn" data-jump="secHotel">🏨 숙소</button>
+      <button type="button" class="qbtn" data-jump="secEasycard">🎫 이지카드</button>
+      <button type="button" class="qbtn" data-jump="secReady">🛂 입국 준비</button>
+      <button type="button" class="qbtn" data-jump="secWeather">🌤️ 날씨</button>
+    </nav>
+
+    <div class="sec-head" id="secFlights"><h2>항공 · 좌석</h2><span class="sec-sub">2026-12-26 최신</span></div>
 
     <!-- Outbound -->
     <article class="card ticket">
@@ -597,15 +649,16 @@
         <div class="port right"><div class="port-code">TPE</div><div class="port-time">10:30</div><div class="port-name">타오위안 T1</div></div>
       </div>
       <div class="perf" aria-hidden="true"></div>
-      <div class="pnr-grid">
-        <button type="button" class="copy-chip" data-copy="F2B93V" data-label="손현수 PNR (RF511)"><span class="cc-k">손현수 PNR</span><span class="cc-v">F2B93V</span><svg class="ic"><use href="#i-copy"/></svg></button>
-        <button type="button" class="copy-chip" data-copy="MQ2A2R" data-label="이다빈 PNR (RF511)"><span class="cc-k">이다빈 PNR</span><span class="cc-v">MQ2A2R</span><svg class="ic"><use href="#i-copy"/></svg></button>
-        <button type="button" class="copy-chip" data-copy="1400831292743443" data-label="트립닷컴 예약번호"><span class="cc-k">트립닷컴 예약번호</span><span class="cc-v">1400831292743443</span><svg class="ic"><use href="#i-copy"/></svg></button>
+      <div class="seat-grid" aria-label="출국편 사전 좌석">
+        <div class="seat-chip"><span class="sc-k">손현수</span><span class="sc-v">16E</span><span class="sc-t">가운데</span></div>
+        <div class="seat-chip"><span class="sc-k">이다빈</span><span class="sc-v">16F</span><span class="sc-t">창가</span></div>
       </div>
+      <div class="seat-note"><svg class="ic"><use href="#i-warn"/></svg><span>유료 <b>사전 좌석 지정 완료</b> (나란히). 온라인 체크인 <b>12/27 08:45 오픈 때 좌석을 절대 변경하지 마세요!</b></span></div>
       <ul class="ticket-notes">
         <li>온라인 체크인: 출발 <b>24시간 전 ~ 3시간 전</b> (12/27 08:45 오픈) · 표시 시간은 현지 시각</li>
         <li>수하물: 위탁 15kg + 기내 10kg · 보조배터리는 기내 휴대 전용</li>
-        <li>PNR 4개: 손현수 F2B93V / BN36VA · 이다빈 MQ2A2R / V2APV4</li>
+        <li>예약번호(PNR)·탑승권은 폰 저장 파일(PDF/캡처) 또는 트립닷컴 앱에서 확인</li>
+        <li>참고: 에어로케이 12/26 기준 RF511·RF512 <b>비정상 운항 공지 없음</b></li>
       </ul>
     </article>
 
@@ -623,19 +676,17 @@
         <div class="port right"><div class="port-code">CJJ</div><div class="port-time">15:00</div><div class="port-name">청주공항</div></div>
       </div>
       <div class="perf" aria-hidden="true"></div>
-      <div class="pnr-grid">
-        <button type="button" class="copy-chip" data-copy="BN36VA" data-label="손현수 PNR (RF512)"><span class="cc-k">손현수 PNR</span><span class="cc-v">BN36VA</span><svg class="ic"><use href="#i-copy"/></svg></button>
-        <button type="button" class="copy-chip" data-copy="V2APV4" data-label="이다빈 PNR (RF512)"><span class="cc-k">이다빈 PNR</span><span class="cc-v">V2APV4</span><svg class="ic"><use href="#i-copy"/></svg></button>
-      </div>
+      <div class="safe-note"><svg class="ic"><use href="#i-warn"/></svg><span>예약번호(PNR)·탑승권은 <b>폰 저장 파일(PDF/캡처)</b> 또는 <b>트립닷컴 앱</b>에서 확인하세요.</span></div>
       <ul class="ticket-notes">
         <li>해외 출발이라 <b>온라인 체크인 불가</b> → 타오위안 T1 에어로케이 카운터에서만 수속</li>
         <li>수하물: 위탁 15kg + 기내 10kg · 08:30~09:00 공항 도착 권장 · 현지 시각 기준</li>
+        <li>참고: 에어로케이 12/26 기준 RF511·RF512 <b>비정상 운항 공지 없음</b></li>
       </ul>
     </article>
 
     <!-- Hotel -->
-    <article class="card">
-      <div class="card-top"><span class="pill pill-terra">숙소 · 2박</span><span class="card-meta">시먼역 6번 출구 도보 2분</span></div>
+    <article class="card" id="secHotel">
+      <div class="card-top"><span class="pill pill-terra">숙소 · 2박</span><span class="card-meta">시먼역 6번 출구 도보 2분 · 965번 정류장 도보 7분</span></div>
       <h3 class="hotel-name">明日大飯店 <span>Tomorrow Hotel</span></h3>
       <div class="addr-box">
         <span class="addr-zh">台北市萬華區成都路23號</span>
@@ -643,47 +694,87 @@
       </div>
       <div class="kv">
         <div class="kv-row"><span class="kv-k">영문 주소</span><span class="kv-v">No. 23, Chengdu Rd, Wanhua District, Taipei City, Taiwan</span></div>
-        <div class="kv-row"><span class="kv-k">아고다 예약</span><span class="kv-v"><button type="button" class="copy-chip small" data-copy="1789354114" data-label="아고다 예약번호"><span class="cc-v">1789354114</span><svg class="ic"><use href="#i-copy"/></svg></button> <span class="muted" style="font-size:12px">Kakao Pay 결제</span></span></div>
-        <div class="kv-row"><span class="kv-k">객실</span><span class="kv-v">Double Economy × 2객실 (각자 1방 · 약 8㎡) · 전용 욕실·샤워실 · 비데 없음</span></div>
-        <div class="kv-row"><span class="kv-k">포함</span><span class="kv-v">무료 Wi-Fi · 생수 · 조식 불포함</span></div>
-        <div class="kv-row"><span class="kv-k">요청사항</span><span class="kv-v">고층 · 조용한 방 · 여행 가방 보관</span></div>
-        <div class="kv-row"><span class="kv-k">무료 취소</span><span class="kv-v"><b class="hl">2026-12-25 전</b></span></div>
+        <div class="kv-row"><span class="kv-k">위치</span><span class="kv-v">시먼역 6번 출구 <b>도보 2분</b> · 965번 지우펀 버스 정류장 <b>도보 7분</b></span></div>
+        <div class="kv-row"><span class="kv-k">객실</span><span class="kv-v">Double Economy × 2객실 (성인 2명 각자 1방 · 약 8㎡) · 전용 욕실·샤워실 · <b>비데 없음</b></span></div>
+        <div class="kv-row"><span class="kv-k">포함</span><span class="kv-v">무료 Wi-Fi · 생수 제공 · <b>조식 미포함</b> · <b>냉장고 없음</b></span></div>
+        <div class="kv-row"><span class="kv-k">요청사항</span><span class="kv-v">고층 · 조용한 방 · 짐 보관 요청됨</span></div>
         <div class="kv-row"><span class="kv-k">숙박</span><span class="kv-v">12/28 체크인 – 12/30 체크아웃 · 체크인 15:00 이후</span></div>
       </div>
-      <div class="note-warn"><svg class="ic"><use href="#i-warn"/></svg><span>2025년 대만 규정으로 칫솔·치약·면도기 등 <b>일회용 어메니티가 제공되지 않아요.</b> 꼭 챙겨 가세요.</span></div>
+      <div class="note-warn"><svg class="ic"><use href="#i-warn"/></svg><span>칫솔·치약·면도기 등 <b>일회용 어메니티가 제공되지 않아요.</b> 직접 지참하세요!</span></div>
+      <div class="safe-note"><svg class="ic"><use href="#i-warn"/></svg><span>아고다 예약번호는 <b>폰 저장 파일(PDF/캡처)</b> 또는 <b>아고다 앱</b>에서 확인하세요. (카카오페이 결제 완료)</span></div>
       <div class="link-row">
         <a class="btn-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Tomorrow%20Hotel%20No.%2023%20Chengdu%20Rd%20Wanhua%20District%20Taipei">호텔 지도 보기 <svg class="ic"><use href="#i-ext"/></svg></a>
       </div>
     </article>
 
-    <div class="sec-head"><h2>날씨 &amp; 준비</h2><span class="sec-sub">12/28 도착일 기준</span></div>
+    <!-- EasyCard -->
+    <article class="card" id="secEasycard">
+      <div class="card-top"><span class="pill pill-jade">🎫 이지카드 · 클룩 구매 완료</span><span class="card-meta">2장 · 초기 잔액 TWD 400 포함</span></div>
+      <div class="kv">
+        <div class="kv-row"><span class="kv-k">수령처</span><span class="kv-v"><b>타오위안 공항 T1 · 1F 유나이트 트래블러(Unite Traveler) 카운터</b><br>입국장 나와서 <b>좌회전 → 끝까지 직진</b></span></div>
+        <div class="kv-row"><span class="kv-k">운영시간</span><span class="kv-v">04:30 ~ 23:00</span></div>
+        <div class="kv-row"><span class="kv-k">수령 방법</span><span class="kv-v">클룩 E-바우처 <b>QR 제시</b> · 2장 · 초기 잔액 <b>TWD 400</b> 포함 · <b>SIM 미포함</b></span></div>
+        <div class="kv-row"><span class="kv-k">바로 사용</span><span class="kv-v">수령하면 바로 충전 없이 공항 MRT · 버스 · 편의점 결제에 사용 가능</span></div>
+      </div>
+      <div class="tip-box">🚇 공항 MRT 직통 A12 → A1 타이베이역 <b>36분 · NT$160</b> + 반난선 1정거장(시먼역) <b>NT$20</b> = <b>1인 약 46~55분 · NT$180</b></div>
+      <p class="fine">🔒 E-바우처 QR은 폰 저장 파일(PDF/캡처) 또는 클룩 앱에서 확인하세요. 공개 페이지에는 싣지 않아요.</p>
+    </article>
+
+    <div class="sec-head" id="secReady"><h2>입국 준비 상태</h2><span class="sec-sub">2명 모두 완료</span></div>
+
+    <!-- Ready status -->
+    <article class="card">
+      <div class="card-top"><span class="pill pill-jade">✅ 준비 완료</span><span class="card-meta">출국 전 최종 확인</span></div>
+      <ul class="ready-list">
+        <li class="is-done"><span class="rd-ico" aria-hidden="true">🛂</span><div><b>TWAC 온라인 입국신고서 — 2명 모두 제출</b><span>12/22 제출 완료 · 항공·숙소·날짜 변동 없으면 그대로 OK</span></div></li>
+        <li class="is-done"><span class="rd-ico" aria-hidden="true">🎫</span><div><b>이지카드 2장 — 클룩 구매</b><span>초기 잔액 TWD 400 포함 · T1 1F 유나이트 트래블러 카운터에서 수령</span></div></li>
+        <li class="is-done"><span class="rd-ico" aria-hidden="true">💺</span><div><b>출국편 사전 좌석 — 지정</b><span>손현수 16E(가운데) · 이다빈 16F(창가) · 온라인 체크인 때 좌석 변경 금지</span></div></li>
+        <li class="is-done"><span class="rd-ico" aria-hidden="true">📶</span><div><b>여행자 보험 · eSIM — 구매</b><span>설치 방법·보험 증권은 미리 캡처해 두기</span></div></li>
+        <li><span class="rd-ico" aria-hidden="true">💳</span><div><b>카카오뱅크 트래블 체크카드 — 실물 지참 필수</b><span>Visa · 애플페이 미지원 · 야시장·노점 현금용으로 <b>타오위안 공항 ATM 인출 권장</b> (월 5회 수수료 무료)</span></div></li>
+        <li><span class="rd-ico" aria-hidden="true">🛫</span><div><b>RF511 온라인 체크인 — 12/27(일) 08:45 오픈</b><span>체크인만 진행 · 좌석 16E·16F는 변경하지 않기</span></div></li>
+      </ul>
+      <div class="safe-note"><svg class="ic"><use href="#i-warn"/></svg><span><b>예약번호 · QR 바우처</b>는 폰 저장 파일(PDF/캡처) 또는 <b>트립닷컴 · 아고다 · 클룩 앱</b>에서 확인하세요.</span></div>
+    </article>
+
+    <div class="sec-head" id="secWeather"><h2>타이베이 날씨</h2><span class="sec-sub">2026-12-26 06:12 조회 기준</span></div>
 
     <!-- Weather -->
     <article class="card">
-      <div class="card-top"><span class="pill pill-jade">Day 1 날씨</span><span class="card-meta">Apple Weather · 12/28 타이베이</span></div>
-      <div class="wx-main">
-        <div class="wx-ico" aria-hidden="true">☀️</div>
-        <div>
-          <div class="wx-cond">대체로 맑음</div>
-          <div class="wx-temps"><b>9°</b><span>/ 19°</span></div>
-        </div>
-      </div>
-      <div class="wx-bar" aria-hidden="true"><span class="t">9°</span><div class="wx-track"></div><span class="t hi">19°</span></div>
-      <div class="wx-chips"><span>일교차 10°C</span><span>강수 24%</span><span>일몰 17:13</span></div>
-      <p class="wx-note">지우펀 산지는 더 쌀쌀하고 바람·비 변수가 있어요. 얇은 겉옷과 작은 우산을 챙기세요.</p>
+      <div class="card-top"><span class="pill pill-jade">3일 예보</span><span class="card-meta">Apple Weather · 타이베이</span></div>
+      <ul class="wx-list">
+        <li class="wxday now">
+          <div class="wd-date">12/28<small>월 · Day 1</small></div>
+          <div class="wd-ico" aria-hidden="true">⛅</div>
+          <div class="wd-body"><div class="wd-cond">구름 조금</div><div class="wd-sub">강수 0% · 일몰 17:13</div></div>
+          <div class="wd-temp"><b>10°</b><span> / 20°</span></div>
+        </li>
+        <li class="wxday">
+          <div class="wd-date">12/29<small>화 · Day 2</small></div>
+          <div class="wd-ico" aria-hidden="true">🌦️</div>
+          <div class="wd-body"><div class="wd-cond">밤 이슬비</div><div class="wd-sub">강수 36% · 16시 이후~밤</div></div>
+          <div class="wd-temp"><b>14°</b><span> / 22°</span></div>
+        </li>
+        <li class="wxday">
+          <div class="wd-date">12/30<small>수 · Day 3</small></div>
+          <div class="wd-ico" aria-hidden="true">🌤️</div>
+          <div class="wd-body"><div class="wd-cond">오전 이슬비 · 오후 맑음</div><div class="wd-sub">강수 72% · 14시 이후 맑음</div></div>
+          <div class="wd-temp"><b>18°</b><span> / 24°</span></div>
+        </li>
+      </ul>
+      <p class="wx-tip">💡 <b>접이식 우산 + 일교차 대비 얇은 겉옷</b>을 챙기세요. 지우펀 산지는 더 쌀쌀하고 바람·비 변수가 있어요.</p>
     </article>
 
     <!-- Reminders -->
     <article class="card">
       <div class="card-top"><span class="pill pill-terra">꼭 기억할 것</span><span class="card-meta">출국 전 체크</span></div>
       <ul class="rem-list">
-        <li><span class="rem-ico" aria-hidden="true">🛂</span><div><b>TWAC 온라인 입국신고서</b><span>출국 7일 전인 <b>2026-12-21</b>부터 공식 사이트에서 무료 작성</span></div></li>
-        <li><span class="rem-ico" aria-hidden="true">✅</span><div><b>eSIM · 여행자 보험</b><span>구매 완료 — 설치 방법과 보험 증권은 미리 캡처해 두기</span></div></li>
-        <li><span class="rem-ico" aria-hidden="true">💳</span><div><b>카카오뱅크 트래블 체크카드 (Visa)</b><span>애플페이 미지원(2027년 1분기 예정) → <b>실물 카드 필수</b>. 외화통장 개설 확인. 2027-12-31까지 해외 결제 수수료·월 5회 ATM 출금 수수료 면제</span></div></li>
-        <li><span class="rem-ico" aria-hidden="true">💵</span><div><b>소액 현금 10~15만 원 상당</b><span>야시장·노점·이지카드 충전은 현금이 편해요</span></div></li>
+        <li><span class="rem-ico" aria-hidden="true">🛂</span><div><b>TWAC 온라인 입국신고서 — 2명 모두 제출 완료</b><span>12/22 완료 · 항공·숙소·날짜 변동 없으면 그대로 OK</span></div></li>
+        <li><span class="rem-ico" aria-hidden="true">💺</span><div><b>출국편 좌석 16E(손현수) · 16F(이다빈)</b><span>사전 좌석 지정 완료 — 온라인 체크인 때 <b>좌석 변경 금지!</b></span></div></li>
+        <li><span class="rem-ico" aria-hidden="true">🎫</span><div><b>이지카드 2장 수령 (클룩)</b><span>타오위안 T1 1F 유나이트 트래블러 카운터 (04:30~23:00) · E-바우처 QR 제시 · 초기 잔액 TWD 400</span></div></li>
+        <li><span class="rem-ico" aria-hidden="true">💳</span><div><b>카카오뱅크 트래블 체크카드 (Visa)</b><span>애플페이 미지원 → <b>실물 카드 필수</b>. 야시장·노점 현금용으로 타오위안 공항 ATM 인출 권장 (월 5회 수수료 무료)</span></div></li>
         <li><span class="rem-ico" aria-hidden="true">🔌</span><div><b>110V 11자형 돼지코 · 멀티탭</b><span>보조배터리는 기내 반입 전용 (위탁 불가)</span></div></li>
-        <li><span class="rem-ico" aria-hidden="true">🧳</span><div><b>호텔 무료 취소 12/25 전</b><span>칫솔·치약·면도기 등 일회용 어메니티는 지참 (호텔 미제공)</span></div></li>
-        <li><span class="rem-ico" aria-hidden="true">🛫</span><div><b>체크인</b><span>RF511은 온라인 체크인(출발 24h~3h 전) · RF512는 해외 출발이라 공항 카운터 수속만</span></div></li>
+        <li><span class="rem-ico" aria-hidden="true">🧳</span><div><b>치솔·치약·면도기 지참</b><span>호텔 일회용 어메니티 미제공 · 냉장고 없음 · 조식 미포함</span></div></li>
+        <li><span class="rem-ico" aria-hidden="true">🛫</span><div><b>체크인</b><span>RF511은 온라인 체크인(출발 24h~3h 전, 12/27 08:45 오픈) · RF512는 해외 출발이라 공항 카운터 수속만</span></div></li>
       </ul>
     </article>
 
@@ -807,14 +898,14 @@
       <div class="progress-top"><h2>출국 전 체크리스트</h2><span id="chkCount">0 / 0 완료</span></div>
       <div class="progress-bar" role="progressbar" aria-label="체크 진행률" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="chkBar"><div class="progress-fill" id="chkFill"></div></div>
       <div class="progress-sub" id="chkSub">체크한 내용은 이 기기에 자동 저장돼요</div>
-      <div class="progress-note" id="chkScope">짐 준비물 22개 기준 · 🛍️ 기념품·장보기 6개는 아래에서 따로 체크해요</div>
+      <div class="progress-note" id="chkScope">준비물 24개 기준 · 🛍️ 기념품·장보기 6개는 아래에서 따로 체크해요</div>
     </article>
     <div id="chkGroups"></div>
     <details class="card shopping-card" id="shopCard" open>
       <summary><span class="pill pill-gold">🛍️ 기념품 · 편의점 장보기</span><span class="shop-count" id="shopCount">0 / 6</span></summary>
       <div class="chk-list shop-list" id="shopList"></div>
       <div class="shop-foot">
-        <span class="shop-note">준비물 22개와 따로 세요 · 이 기기에 자동 저장</span>
+        <span class="shop-note">준비물 24개와 따로 세요 · 이 기기에 자동 저장</span>
         <button type="button" id="shopReset" class="btn-reset small">장보기 초기화</button>
       </div>
     </details>
@@ -949,8 +1040,8 @@
     var msg;
     if (today < dayUtc(12, 21)) msg = '12/21(월) — TWAC 온라인 입국신고서 작성 오픈 (출국 7일 전)';
     else if (today < dayUtc(12, 25)) msg = 'TWAC 작성하기 · 12/25 전 호텔 무료 취소 기한 확인';
-    else if (today < dayUtc(12, 27)) msg = '12/27(일) 08:45 — RF511 온라인 체크인 오픈';
-    else if (today < dayUtc(12, 28)) msg = '내일 08:45 청주공항 출발 (RF511) · 온라인 체크인 확인';
+    else if (today < dayUtc(12, 27)) msg = '12/27(일) 08:45 — RF511 온라인 체크인 오픈 · 좌석(16E·16F) 변경 금지!';
+    else if (today < dayUtc(12, 28)) msg = '내일 08:45 청주공항 출발 (RF511) · 온라인 체크인 완료 확인 · 좌석 변경 금지';
     else if (today === dayUtc(12, 28)) msg = '오늘 08:45 청주 출발 → 10:30 타오위안 T1 → 공항철도 A12 → A1 → 시먼역';
     else if (today === dayUtc(12, 29)) msg = '오늘은 지우펀 — 965번 직행버스 · 막차 21:00 전에 복귀';
     else if (today === dayUtc(12, 30)) msg = '오늘 11:30 타오위안 T1 출발 (RF512) · 08:30~09:00 공항 도착';
@@ -976,6 +1067,12 @@
     b.addEventListener('click', function(){ activateTab(b.getAttribute('data-tab')); });
   });
   document.addEventListener('click', function(e){
+    var j = e.target.closest ? e.target.closest('[data-jump]') : null;
+    if (j) {
+      var target = document.getElementById(j.getAttribute('data-jump'));
+      if (target) { try{ target.scrollIntoView({ behavior: 'smooth', block: 'start' }); }catch(err){ target.scrollIntoView(); } }
+      return;
+    }
     var g = e.target.closest ? e.target.closest('[data-goto]') : null;
     if (g) {
       activateTab(g.getAttribute('data-goto'));
@@ -1000,18 +1097,19 @@
       summary: '청주 08:45 출발 → 타오위안 T1 10:30 도착 → 공항철도 + 반난선으로 시먼역 → 숙소에 짐 맡기고 시먼딩 산책.',
       bus: null,
       items: [
-        { time: '08:45', title: '에어로케이 RF511 청주(CJJ) 출발', tag: '항공', flight: true, desc: '10:30 타오위안(TPE) T1 도착 · 약 2시간 45분<br>온라인 체크인: 출발 24h~3h 전 (12/27 08:45 오픈)<br>위탁 15kg + 기내 10kg · PNR 손현수 F2B93V / 이다빈 MQ2A2R' },
-        { time: '10:30', title: '타오위안 공항 T1 도착', desc: '입국 수속 · 수하물 찾기 · 이지카드 구매/충전 · 소액 환전. 야시장·노점은 현금 필수!',
+        { time: '08:45', title: '에어로케이 RF511 청주(CJJ) 출발', tag: '항공', flight: true, desc: '10:30 타오위안(TPE) T1 도착 · 약 2시간 45분<br>온라인 체크인: 출발 24h~3h 전 (12/27 08:45 오픈) · <b>좌석 16E·16F 절대 변경 금지!</b><br>위탁 15kg + 기내 10kg · 사전 좌석: 손현수 <b>16E(가운데)</b> / 이다빈 <b>16F(창가)</b>' },
+        { time: '10:30', title: '타오위안 공항 T1 도착', desc: '입국 수속 · 수하물 찾기 · 이지카드 수령 · ATM 인출 · 소액 환전. 야시장·노점은 현금 필수!',
           arrival: [
-            { t: '입국심사', d: 'TWAC 완료 화면 준비 · 여권' },
+            { t: '입국심사', d: 'TWAC 완료 화면 준비 · 여권 (2명 모두 제출 완료)' },
             { t: '위탁 수하물 수령', d: '수하물 찾는 곳에서 위탁 가방 챙기기' },
-            { t: 'ATM 출금 · 이지카드 준비', d: '<b>카카오뱅크 트래블 체크 실물카드</b> · 월 5회 ATM 출금 수수료 면제 · 편의점/MRT역에서 <b>이지카드</b> 구매·충전' },
-            { t: '공항철도 A12 탑승', d: '직행 A1 타이베이역 → 반난선 1정거장 시먼역' }
+            { t: 'ATM 출금 · 이지카드 수령', d: '<b>카카오뱅크 트래블 체크 실물카드</b>로 ATM 인출 (월 5회 수수료 면제) · <b>1F 입국장 나와서 좌회전 → 끝까지 직진 → 유나이트 트래블러(Unite Traveler) 카운터</b>에서 클룩 이지카드 2장 수령 (E-바우처 QR 제시 · 04:30~23:00 · 초기 잔액 TWD 400 포함)' },
+            { t: '공항철도 A12 탑승', d: '<b>이지카드로 바로 탑승</b> · 직행 A1 타이베이역 36분 (NT$160) → 반난선 1정거장 시먼역 (NT$20)' }
           ] },
-        { time: '11:20', title: '공항철도 직행 A12 → A1 타이베이역 → 시먼역', transit: true, desc: '총 약 55~60분 · 약 NT$180 (약 7,300원)',
-          steps: ['A12 공항 T1 승차 (공항철도 직행)', '약 35분 → A1 타이베이역', '반난선(파란선) 1정거장 → 시먼역'] },
+        { time: '11:20', title: '공항철도 직행 A12 → A1 타이베이역 → 시먼역', transit: true, desc: '1인 약 46~55분 · <b>NT$180</b> (약 7,300원) · 수령한 이지카드 바로 사용',
+          steps: ['A12 공항 T1 승차 (공항철도 직행)', '36분 → A1 타이베이역', '반난선(파란선) 1정거장 → 시먼역'] },
         { time: '12:30', title: '明日大飯店에 짐 보관', desc: '시먼역 6번 출구 도보 2분. 체크인은 15:00 이후라 프런트에 짐을 먼저 맡겨요. (고층·조용한 방·가방 보관 요청해 둠)',
           links: [{ label: '숙소 지도 ↗', url: HOTEL_MAP }] },
+        { time: '12:40', title: '이지카드 잔액 확인', desc: '카드마다 초기 잔액 TWD 400에서 공항철도·MRT NT$180을 쓰고 남은 금액 확인. 모자라면 편의점·MRT역에서 충전해요.' },
         { time: '13:00', title: '점심 — 시먼딩 우육면 · 곱창국수', desc: '짐 맡기고 바로 먹기 좋은 시먼딩 도보권. 메뉴 1개 평균 NT$60~80.' },
         { time: '14:30', title: '시먼홍러우 → 보피랴오 역사거리', desc: '붉은 벽돌 홍러우 광장과 옛 벽돌 골목 산책. 아래 “사진 스팟 아이디어”에 지도 링크를 모았어요.',
           links: [{ label: '시먼홍러우 ↗', url: mapQ('西門紅樓 台北') }, { label: '보피랴오 역사거리 ↗', url: mapQ('剝皮寮歷史街區') }] },
@@ -1019,7 +1117,7 @@
         { time: '17:13', title: '일몰', desc: '12/28 타이베이 일몰 17:13. 야외 스팟이라면 해 질 녘에 맞춰 자리 잡기.' },
         { time: '18:00', title: '저녁 — 시먼딩 야시장 · 거리 음식', desc: '메뉴 1개 평균 NT$60~80 (2,400~3,200원) · 배부른 한 끼 1인 NT$250~400 (1만~1.6만원) · 현금 필수',
           links: [{ label: '🍜 시먼딩·야시장 맛집 지도 →', tab: 'calc', anchor: 'foodMap' }, { label: '계산기에서 환전하기 →', tab: 'calc' }] },
-        { time: '19:30', title: '호텔 체크인 & 휴식', desc: '무료 Wi-Fi · 생수 제공. 칫솔·치약·면도기 등 일회용 어메니티는 없어요.' }
+        { time: '19:30', title: '호텔 체크인 & 휴식', desc: '무료 Wi-Fi · 생수 제공 · 냉장고 없음 · 조식 미포함. 칫솔·치약·면도기 등 일회용 어메니티는 없어요.' }
       ],
       spotsTitle: '시먼딩 ↔ 타이베이 시내',
       spots: [
@@ -1077,7 +1175,7 @@
           links: [{ label: '공식 시간표 ↗', url: TAIWRIP_965 }] },
         { time: '16:00쯤', title: '九份老街 도착 — 골목 · 홍등 · 계단 포토 스팟', desc: '해 질 녘 계단 포토 스팟은 일몰 전에 미리 자리 잡기. 타로볼·땅콩아이스크림 같은 간식도.',
           links: [{ label: '九份老街 지도 ↗', url: mapQ('九份老街') }] },
-        { time: '17:13', title: '일몰 & 홍등 야경', desc: '타이베이 일몰 17:13. 지우펀은 산지라 더 쌀쌀하고 바람·비 변수가 있어요. 겉옷과 우산 챙기기.' },
+        { time: '17:13', title: '일몰 & 홍등 야경', desc: '타이베이 일몰 17:13. 12/29는 <b>16시 이후~밤 이슬비 (강수 36%)</b> · 지우펀은 산지라 더 쌀쌀하고 바람·비 변수가 있어요. 겉옷과 접이식 우산 챙기기.' },
         { time: '18:30', title: '지우펀에서 저녁', desc: '골목 식당 · 노점 저녁. 현금을 준비하세요.' },
         { time: '19:30', title: '九份老街 정류장 → 965번으로 시먼 복귀', transit: true, desc: '막차 21:00 이전에! 20시 전후로 정류장으로 이동하는 걸 권해요. 하차 시 태그 필수.' },
         { time: '21:00', title: '숙소 복귀 & 짐 정리', desc: '내일 아침 08:00 공항 출발이에요. 짐을 미리 싸 두면 편해요.' }
@@ -1094,12 +1192,12 @@
       summary: '08:00 시먼역 출발 → 08:30~09:00 타오위안 T1 도착 → 카운터 수속 → 11:30 RF512 → 15:00 청주.',
       bus: null,
       items: [
-        { time: '07:30', title: '체크아웃', desc: '칫솔·치약 등 일회용 어메니티는 없었으니 챙긴 것 다시 확인. 시먼역 6번 출구로 나가기.' },
+        { time: '07:30', title: '체크아웃', desc: '칫솔·치약 등 챙긴 것 다시 확인 (냉장고 없음·조식 미포함). 12/30은 <b>오전 이슬비 → 14시 이후 맑음 (강수 72%)</b> · 시먼역 6번 출구로 나가기.' },
         { time: '08:00', title: '시먼역 → 타이베이역 → 공항철도 A1 → A12 타오위안 T1', transit: true, desc: '약 55~60분 · 약 NT$180 (약 7,300원)',
           steps: ['시먼역 → 타이베이역 (반난선 1정거장)', 'A1 → A12 공항철도 약 35분', '타오위안 공항 T1 하차'] },
         { time: '08:30', title: '타오위안 T1 도착 · 카운터 수속', desc: '08:30~09:00 사이 도착 권장. RF512는 해외 출발이라 온라인 체크인 불가 → 에어로케이 카운터에서 수속. 위탁 15kg + 기내 10kg · 보조배터리는 기내 가방에.' },
         { time: '10:00', title: '면세점 & 탑승 대기', desc: '남은 동전 정리, 선물 마저 사기.' },
-        { time: '11:30', title: '에어로케이 RF512 타오위안 T1 출발', tag: '항공', flight: true, desc: '15:00 청주(CJJ) 도착 · 약 2시간 30분<br>PNR 손현수 BN36VA / 이다빈 V2APV4' }
+        { time: '11:30', title: '에어로케이 RF512 타오위안 T1 출발', tag: '항공', flight: true, desc: '15:00 청주(CJJ) 도착 · 약 2시간 30분<br>해외 출발이라 온라인 체크인 불가 · 예약번호는 폰 저장 파일/트립닷컴 앱에서 확인' }
       ],
       spots: []
     }
@@ -1604,14 +1702,17 @@
 
   /* ---------------- Checklist ---------------- */
   var CHECK_KEY = 'tw_check_v1';
+  var CHECK_DEFAULT_DONE = { twac: 1, seat: 1, easycard: 1 };
   var CHECK_GROUPS = [
     { id: 'docs', title: '서류·결제', ico: '🛂', items: [
       { id: 'passport', text: '여권', sub: '유효기간 6개월 이상 남았는지 확인' },
-      { id: 'twac', text: 'TWAC 온라인 입국신고서', sub: '12/21(출국 7일 전)부터 무료 작성' },
-      { id: 'resv', text: '항공권 · 호텔 예약 확인', sub: '오프라인에서도 볼 수 있게 캡처해 두기' },
-      { id: 'checkin', text: 'RF511 온라인 체크인', sub: '12/27 08:45 오픈 · 출발 24h~3h 전' },
+      { id: 'twac', text: 'TWAC 온라인 입국신고서', sub: '2명 모두 제출 완료 (12/22) · 항공·숙소·날짜 변동 없으면 그대로 OK' },
+      { id: 'seat', text: '출국편 사전 좌석 지정', sub: '손현수 16E(가운데) · 이다빈 16F(창가) — 체크인 때 변경 금지!' },
+      { id: 'easycard', text: '이지카드 2장 수령 (클룩 구매 완료)', sub: '초기 잔액 TWD 400 포함 · 타오위안 T1 1F 유나이트 트래블러 카운터 (04:30~23:00)' },
+      { id: 'resv', text: '항공권 · 호텔 예약 확인', sub: '예약번호·QR은 폰 저장 파일(PDF/캡처) 또는 트립닷컴·아고다·클룩 앱에서' },
+      { id: 'checkin', text: 'RF511 온라인 체크인', sub: '12/27 08:45 오픈 · 체크인만, 좌석(16E·16F) 변경 금지' },
       { id: 'card', text: '카카오뱅크 트래블 체크카드 실물', sub: '애플페이 미지원 · Visa 실물 카드 필수' },
-      { id: 'cash', text: '소액 현금 10~15만 원 상당', sub: '야시장 · 노점 · 이지카드 충전용' },
+      { id: 'cash', text: '소액 현금 10~15만 원 상당', sub: '야시장 · 노점은 현금 · 타오위안 공항 ATM 인출 권장 (월 5회 수수료 무료)' },
       { id: 'esim', text: '대만 eSIM', sub: '구매 완료 · 설치 방법 미리 확인' },
       { id: 'insurance', text: '여행자 보험', sub: '구매 완료 · 증권 캡처' }
     ]},
@@ -1629,9 +1730,9 @@
       { id: 'tissue', text: '물티슈 · 손소독제 · 휴지 소포장' }
     ]},
     { id: 'clothes', title: '옷·날씨', ico: '🧥', items: [
-      { id: 'jacket', text: '얇은 겉옷 · 바람막이', sub: '9~19°C · 일교차 10°C' },
+      { id: 'jacket', text: '얇은 겉옷 · 바람막이', sub: '10~20°C · 일교차 10°C (12/28)' },
       { id: 'warm', text: '지우펀용 더 따뜻한 겉옷', sub: '산지 바람 · 추위 대비' },
-      { id: 'umbrella', text: '작은 우산', sub: '강수 24% · 지우펀 비 변수' },
+      { id: 'umbrella', text: '접이식 우산', sub: '12/29 밤 36% · 12/30 오전 72% · 지우펀 비 변수' },
       { id: 'shoes', text: '편한 운동화' },
       { id: 'socks', text: '여분 양말 · 속옷' }
     ]}
@@ -1639,6 +1740,14 @@
   var checked = store.get(CHECK_KEY, {});
   if (!checked || typeof checked !== 'object') checked = {};
   Object.keys(checked).forEach(function(k){ if (checked[k] !== 1 && checked[k] !== true) delete checked[k]; });
+  /* 12/26 업데이트: 새로 완료된 3개 항목(이지카드 구매 · TWAC 2명 제출 · 출국편 좌석 지정)을
+     한 번만 기본 체크로 반영. 기존 사용자의 체크 기록은 그대로 두고, 이후 해제한 상태도 유지된다. */
+  var CHECK_MIGR_KEY = 'tw_check_defaults_v2';
+  if (!store.get(CHECK_MIGR_KEY, false)) {
+    Object.keys(CHECK_DEFAULT_DONE).forEach(function(k){ if (!checked[k]) checked[k] = 1; });
+    store.set(CHECK_KEY, checked);
+    store.set(CHECK_MIGR_KEY, true);
+  }
 
   function chkItemHtml(it){
     var on = !!checked[it.id];
@@ -1681,6 +1790,8 @@
     $('#chkFill').style.width = pct + '%';
     var bar = $('#chkBar'); if (bar) bar.setAttribute('aria-valuenow', String(pct));
     $('#chkSub').textContent = (total && done === total) ? '모든 준비 완료! 즐거운 여행 되세요 ✈️' : '체크한 내용은 이 기기에 자동 저장돼요';
+    var scope = $('#chkScope');
+    if (scope) scope.textContent = '준비물 ' + total + '개 기준 · 🛍️ 기념품·장보기 ' + SHOP_ITEMS.length + '개는 아래에서 따로 체크해요';
   }
 
   var resetArmed = false, resetTimer = null;
@@ -1708,6 +1819,7 @@
       clearTimeout(resetTimer);
       resetArmed = false; btn.classList.remove('armed'); btn.textContent = '체크 초기화';
       checked = {};
+      Object.keys(CHECK_DEFAULT_DONE).forEach(function(k){ checked[k] = 1; });
       store.set(CHECK_KEY, checked);
       renderChecklist();
       showToast('체크리스트를 초기화했어요');
